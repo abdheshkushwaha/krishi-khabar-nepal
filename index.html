@@ -424,7 +424,7 @@ const SCAM=`<p class="scam">⚠ <span>सरकारले अनुदान �
 function checklist(r){
   if(r._s=="closed"||!/call|award|application|demand/i.test(r.kind))return "";
   const P=(r.papers||"").split("|").filter(Boolean),S=(r.steps||"").split("|").filter(Boolean);
-  const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join("");
+  const li=a=>a.map(x=>`<li>${esc(x.charAt(0).toUpperCase()+x.slice(1))}</li>`).join("");
   return `<details class="howto"><summary>कसरी निवेदन दिने · How to apply ${I.down}</summary><h4>कागजात · Papers</h4><ul class="check">${P.length?li(P):`<li>सूचनामा लेखिएका कागजात · As listed in the notice</li>`}</ul><h4>चरण · Steps</h4><ul class="check">${li(S.length?S:STEPS)}</ul>${SCAM}</details>`;
 }
 const TYPES=[["","सबै","All"],["crops","बाली","Crops"],["livestock","पशुपालन","Livestock"],["fish","माछा","Fish"],["women","महिला","Women"],["youth","युवा","Youth"],["group","समूह/सहकारी","Group or co-op"]];
