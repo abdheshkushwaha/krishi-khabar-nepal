@@ -445,7 +445,7 @@ function render(){
   sel.value=dist;
   $("showOpen").setAttribute("aria-pressed",openOnly);$("showAll").setAttribute("aria-pressed",!openOnly);
   const all=rows.map(live).filter(fits);
-  const info=all.filter(isInfo),L=all.filter(r=>!isInfo(r));
+  const info=rows.map(live).filter(isInfo),L=all.filter(r=>!isInfo(r));
   let h="";
   if(q){
     const w=q.toLowerCase().split(/\s+/).filter(Boolean);
