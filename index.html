@@ -31,7 +31,7 @@ button,select{font:inherit;font-size:16px}
 .provs button{min-height:44px;padding:6px 14px;border-radius:22px;border:1.5px solid #6f9b80;background:transparent;color:#fff;cursor:pointer}
 .provs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d1600;font-weight:800}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
-.row>div{flex:1 1 240px}
+.row>div:not(.toggle){flex:1 1 240px}
 select{width:100%;min-height:46px;padding:8px 12px;border-radius:10px;border:0;background:#fff;color:#12201a}
 .toggle{display:flex;border-radius:10px;overflow:hidden;border:1.5px solid #6f9b80;flex:0 0 auto}
 .toggle button{min-height:44px;padding:6px 14px;border:0;background:transparent;color:#fff;cursor:pointer}
