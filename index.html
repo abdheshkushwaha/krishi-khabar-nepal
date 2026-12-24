@@ -4,114 +4,357 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="AxjsxT5_qydK-2vewhEsP3M_2N2CjD7O9IkGSSOOKWQ" />
-<title>Krishi Khabar Nepal</title>
-<meta name="claude:search" content="Krishi Khabar Nepal is a phone-first page listing Nepal's agriculture subsidy and grant notices. A farmer picks a province, a district and their farmer type, and sees the open programmes for that area, the province and the whole country, each as a card with the amount, who can apply, a papers and steps checklist, last date, a scam warning and a link to the original notice. Deep green with a paddy-gold accent, in Nepali and English, like a notice board or subsidy tracker.">
-<meta name="description" content="Open agriculture subsidies and grants in Nepal, by province and district, with amounts, who can apply, papers, last dates and links to the official notices.">
+<title>Krishi Khabar Nepal · कृषि खबर नेपाल</title>
+<meta name="claude:search" content="Krishi Khabar Nepal is a bilingual Nepali and English website listing open agriculture subsidy and grant notices in Nepal. Visitors pick a province, district and farmer type to see open programmes with amounts, last dates, checklists and links to original notices. It has a photo banner of a rice field, a latest notices box, an important dates box, tool cards and a search, in deep green with gold, like a farm services portal.">
+<meta name="description" content="Open agriculture subsidies and grants in Nepal, by province and district, with amounts, who can apply, last dates and links to the official notices.">
 <meta property="og:title" content="Krishi Khabar Nepal: farm subsidies open near you">
-<meta property="og:description" content="Every open agriculture subsidy and grant notice in Nepal, by province and district, linked to the official notice.">
+<meta property="og:description" content="Every open agriculture subsidy and grant notice in Nepal, by province and district, linked to the official notice. Free and independent.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4d2e'/%3E%3Cpath d='M16 27V9' stroke='%237cc576' stroke-width='2.5' stroke-linecap='round'/%3E%3Cellipse cx='12' cy='13' rx='3.2' ry='6' fill='%23f2b705' transform='rotate(-25 12 13)'/%3E%3Cellipse cx='20' cy='13' rx='3.2' ry='6' fill='%23f2b705' transform='rotate(25 20 13)'/%3E%3C/svg%3E">
+<meta property="og:url" content="https://abdheshkushwaha.github.io/krishi-khabar-nepal/">
+<meta property="og:image" content="https://abdheshkushwaha.github.io/krishi-khabar-nepal/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f4d2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f4d2e'/%3E%3Cpath d='M16 26V10' stroke='%237cc576' stroke-width='2.5' stroke-linecap='round'/%3E%3Cellipse cx='12' cy='13' rx='3.2' ry='6' fill='%23f2b705' transform='rotate(-25 12 13)'/%3E%3Cellipse cx='20' cy='13' rx='3.2' ry='6' fill='%23f2b705' transform='rotate(25 20 13)'/%3E%3Cellipse cx='12.5' cy='20' rx='2.6' ry='5' fill='%237cc576' transform='rotate(-35 12.5 20)'/%3E%3Cellipse cx='19.5' cy='20' rx='2.6' ry='5' fill='%237cc576' transform='rotate(35 19.5 20)'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f7f1,#0d1a12);--ink:light-dark(#12201a,#e8f0ea);--soft:light-dark(#4b5d53,#a9bcb0);--card:light-dark(#ffffff,#16261c);--line:light-dark(#d8e3da,#2a3d31);--field:#0f4d2e;--gold:#f2b705;--leaf:#7cc576;--red:light-dark(#b3261e,#ff8a80)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  color-scheme:light;
+  --bg:#f4f6f3;--ink:#1b2a22;--soft:#56675d;--card:#fff;--line:#dfe6e0;--tint:#eef4ef;
+  --field:#0f4d2e;--field2:#0a3a22;--nav:#14603a;--gold:#f2b705;--leaf:#7cc576;--link:#0f5c36;
+  --red:#b3261e;--redbg:#fdecea;
+  --shadow:0 1px 3px rgb(16 40 26/.08),0 6px 20px rgb(16 40 26/.06);
+}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(20px,4vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1100px;margin:0 auto}
-header{background:var(--field);color:#fff;position:relative;overflow:hidden}
-header svg{position:absolute;right:-20px;bottom:-10px;width:min(46vw,420px);height:auto;opacity:.9;pointer-events:none}
-h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 6px;font-weight:800}
-header p{margin:0;max-width:34em;color:#d9eadf;font-size:17px;position:relative}
-.pick{background:var(--field);color:#fff;padding-top:0}
-.label{font-weight:600;margin:0 0 8px;color:#cfe3d6}
-.provs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-button,select{font:inherit;font-size:16px}
-.provs button{min-height:44px;padding:6px 14px;border-radius:22px;border:1.5px solid #6f9b80;background:transparent;color:#fff;cursor:pointer}
-.provs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d1600;font-weight:800}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
-.row>div:not(.toggle){flex:1 1 240px}
-select{width:100%;min-height:46px;padding:8px 12px;border-radius:10px;border:0;background:#fff;color:#12201a}
-.toggle{display:flex;border-radius:10px;overflow:hidden;border:1.5px solid #6f9b80;flex:0 0 auto}
-.toggle button{min-height:44px;padding:6px 14px;border:0;background:transparent;color:#fff;cursor:pointer}
-.toggle button[aria-pressed=true]{background:#fff;color:var(--field);font-weight:800}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.safe{background:var(--gold);color:#1d1600;font-weight:600;padding:10px max(5vw,16px)}
-h2{font-size:clamp(22px,3.4vw,30px);line-height:1.15;margin:0 0 4px}
-.sub{color:var(--soft);margin:0 0 16px}
-section{margin-bottom:36px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.card h3{font-size:19px;line-height:1.25;margin:0}
-.en{color:var(--soft);font-size:14px;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+.wrap{max-width:1140px;margin:0 auto;padding-inline:max(4vw,16px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:4px}
+button,select,input{font:inherit}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+
+/* utility strip */
+.util{background:#eef2ee;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--soft)}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:34px;flex-wrap:wrap}
+.util p{margin:0;display:flex;gap:8px;align-items:center}
+.util .dot{width:8px;height:8px;border-radius:50%;background:#2f9a5a;flex:none}
+.util a{color:var(--soft);text-decoration:underline;text-underline-offset:2px}
+.util nav{display:flex;gap:14px}
+
+/* brand header */
+.mast{background:#fff}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px;flex-wrap:wrap;padding-block:10px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand b{display:block;font-size:24px;line-height:1.05;font-weight:800;color:var(--field)}
+.brand small{display:block;font-size:13px;letter-spacing:.06em;color:var(--soft);font-weight:600;text-transform:uppercase}
+.search{display:flex;flex:0 1 360px;border:1.5px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.search input{flex:1;border:0;padding:10px 12px;font-size:15px;min-height:44px;background:transparent;color:var(--ink)}
+.search input:focus{outline:none}
+.search:focus-within{border-color:var(--field)}
+.search button{border:0;background:var(--field);color:#fff;padding:0 14px;cursor:pointer;display:grid;place-items:center}
+
+/* main nav */
+.nav{background:var(--nav);position:sticky;top:0;z-index:20;box-shadow:0 2px 6px rgb(0 0 0/.12)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a{display:block;color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;padding:13px 16px;white-space:nowrap;border-bottom:3px solid transparent}
+.nav a:hover,.nav a.on{background:rgb(255 255 255/.08);border-bottom-color:var(--gold)}
+
+/* hero */
+.hero{position:relative;min-height:clamp(400px,52vw,540px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#123d27}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(9 52 30/.94) 0%,rgb(9 52 30/.78) 38%,rgb(9 52 30/.15) 72%,transparent 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:48px}
+.hero .in{max-width:600px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#e7f3ea;background:rgb(255 255 255/.12);border:1px solid rgb(255 255 255/.22);border-radius:999px;padding:4px 12px;margin:0 0 16px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--leaf)}
+.hero h1{font-size:clamp(32px,4.8vw,52px);line-height:1.1;margin:0 0 12px;font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 12px rgb(0 0 0/.25)}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{margin:0 0 22px;font-size:clamp(16px,1.8vw,19px);color:#e3efe7;max-width:32em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:6px;font-weight:700;text-decoration:none;font-size:16px}
+.cta.p{background:var(--gold);color:#1d1600}.cta.p:hover{background:#ffc928}
+.cta.s{border:2px solid #fff;color:#fff}.cta.s:hover{background:rgb(255 255 255/.12)}
+.credit{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11.5px;color:rgb(255 255 255/.75)}
+.credit a{color:inherit}
+@media (max-width:700px){
+  .hero::after{background:linear-gradient(180deg,rgb(9 52 30/.55) 0%,rgb(9 52 30/.9) 60%,rgb(9 52 30/.96) 100%)}
+  .hero{min-height:480px;align-items:flex-end}
+  .mast .wrap{min-height:0}
+  .search{flex:1 1 100%}
+  .util nav{display:none}
+}
+
+/* two cards (news + dates) */
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:-56px;position:relative;z-index:2}
+.box{background:var(--card);box-shadow:var(--shadow);padding:24px 26px 18px;position:relative}
+.box::before{content:"";position:absolute;top:0;left:26px;width:80px;height:6px;background:#2f9a5a}
+.box.gold::before{background:var(--gold)}
+.box h2{font-size:24px;margin:6px 0 12px}
+.box ul{list-style:none;margin:0;padding:0}
+.box li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:baseline}
+.box li:first-child{border-top:0}
+.box .d{font-weight:700;font-size:14.5px;color:var(--ink);line-height:1.3}
+.box .d small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.box a.t{font-weight:600;line-height:1.35;text-decoration-thickness:1px;text-underline-offset:3px}
+.box .m{display:block;color:var(--soft);font-size:13.5px;margin-top:2px}
+.box .more{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:700;text-decoration:none}
+.box .more:hover{text-decoration:underline}
+.urgent{color:#9a6400}
+
+/* section headings */
+.blk{padding:56px 0 8px}
+.eyebrow{display:block;width:80px;height:5px;background:var(--gold);margin-bottom:14px}
+h2.big{font-size:clamp(26px,3.2vw,34px);line-height:1.15;margin:0 0 6px;font-weight:800}
+.sub{color:var(--soft);margin:0 0 22px;max-width:46em}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.tool{background:var(--card);box-shadow:var(--shadow);padding:24px 22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);border-bottom:4px solid transparent;transition:border-color .15s,transform .15s}
+.tool:hover{border-bottom-color:#2f9a5a;transform:translateY(-2px)}
+.tool .ic{width:56px;height:56px;border-radius:50%;background:var(--tint);display:grid;place-items:center;color:var(--field);margin-bottom:4px}
+.tool h3{margin:0;font-size:19px;line-height:1.25}
+.tool p{margin:0;color:var(--soft);font-size:15px}
+.tool span.go{margin-top:auto;font-weight:700;color:var(--link);display:inline-flex;gap:6px;align-items:center}
+
+/* finder */
+.finder{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+.finder .form{padding:clamp(20px,3vw,32px)}
+.finder figure{margin:0;position:relative;min-height:260px}
+.finder figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.finder figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:linear-gradient(transparent,rgb(0 0 0/.65));color:#fff;font-size:12.5px}
+.finder figcaption a{color:inherit}
+@media (max-width:860px){.finder{grid-template-columns:1fr}.finder figure{min-height:200px;order:-1}}
+.step{display:flex;align-items:center;gap:8px;font-weight:700;margin:0 0 8px;font-size:15.5px}
+.step b{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--field);color:#fff;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{min-height:42px;padding:6px 14px;border-radius:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;white-space:nowrap;font-size:15px}
+.chips button:hover{border-color:#2f9a5a}
+.chips button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:#fff;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:18px}
+.row>.grow{flex:1 1 240px}
+select{width:100%;min-height:46px;padding:8px 12px;border-radius:6px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font-size:16px}
+select:disabled{opacity:.6}
+.toggle{display:flex;border-radius:6px;overflow:hidden;border:1.5px solid var(--line);flex:0 0 auto}
+.toggle button{min-height:43px;padding:6px 16px;border:0;background:#fff;color:var(--ink);cursor:pointer;font-size:15px}
+.toggle button[aria-pressed=true]{background:var(--field);color:#fff;font-weight:700}
+.safe{display:flex;gap:10px;align-items:flex-start;background:#fff6d6;color:#4a3a00;border-left:4px solid var(--gold);padding:10px 14px;font-size:14.5px;font-weight:500;margin:0}
+.safe svg{flex:none;margin-top:2px}
+@media (max-width:640px){
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
+  .chips::-webkit-scrollbar{display:none}
+  .toggle{flex:1 1 100%}.toggle button{flex:1}
+}
+
+/* results */
+#out{padding-top:36px}
+#out section{margin-bottom:44px}
+#out h2{font-size:clamp(22px,2.8vw,28px);line-height:1.2;margin:0 0 4px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;align-items:start}
+.card{background:var(--card);border-top:4px solid #2f9a5a;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:12px}
+.card.c-closed{border-top-color:#b9c3bc}.card.c-soon{border-top-color:var(--gold)}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-size:13px;padding:2px 10px;border-radius:12px;background:light-dark(#e6efe8,#22382b);color:var(--ink)}
-.tag.open{background:#1f7a46;color:#fff}.tag.soon{background:var(--gold);color:#1d1600;font-weight:600}
-.tag.closed{background:light-dark(#e4e4e4,#333);color:var(--soft)}.tag.warn{background:light-dark(#fde7e5,#4a1f1c);color:var(--red)}
-dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px}
-dt{color:var(--soft)}dd{margin:0}
-.card a{display:inline-flex;align-items:center;min-height:44px;color:light-dark(#0f4d2e,#9fdcae);font-weight:600}
-.none{padding:16px;border:1.5px dashed var(--line);border-radius:14px;color:var(--soft)}
-.bars{display:grid;gap:8px}
-.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;background:none;border:0;color:inherit;text-align:start;padding:4px 0;cursor:pointer;min-height:44px}
-.bar i{display:block;height:14px;border-radius:7px;background:var(--leaf)}
-.bar b{text-align:end}
-details{border-top:1px solid var(--line);padding-top:6px}
-summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:light-dark(#0f4d2e,#9fdcae)}
-.check{list-style:none;margin:4px 0 8px;padding:0;display:grid;gap:6px;font-size:15px}
-.check li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px}
-.check li::before{content:"";width:18px;height:18px;border:2px solid var(--soft);border-radius:4px;margin-top:3px}
-.check h4{margin:6px 0 2px;font-size:15px}
-.scam{margin:0;font-size:14px;padding:8px 10px;border-radius:10px;background:light-dark(#fff4cc,#3a2f05);color:light-dark(#4a3a00,#ffe08a)}
-footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
-footer p{margin:0 0 6px}
+.tag{font-size:13px;font-weight:600;padding:2px 10px;border-radius:4px;background:var(--tint);color:var(--soft);display:inline-flex;align-items:center;gap:5px}
+.tag.open{background:#1f7a46;color:#fff}.tag.soon{background:var(--gold);color:#1d1600}.tag.later{background:#e3f1e6;color:#1f6b3f}
+.tag.closed{background:#ececec;color:var(--soft)}.tag.ok{background:transparent;border:1px solid var(--line)}.tag.warn{background:var(--redbg);color:var(--red)}
+.card h3{font-size:19px;line-height:1.3;margin:0;font-weight:700}
+.en{color:var(--soft);font-size:14.5px;margin:2px 0 0;line-height:1.45}
+.amt{background:var(--tint);padding:10px 12px;border-left:4px solid #2f9a5a}
+.amt small{display:block;color:var(--soft);font-size:13px;font-weight:600}
+.amt strong{display:block;font-size:17px;line-height:1.35;font-weight:700;color:var(--field)}
+.amt.none{border-left-color:#b9c3bc}.amt.none strong{font-size:15px;font-weight:500;color:var(--soft)}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15px}
+dt{color:var(--soft);display:flex;gap:6px;align-items:center;white-space:nowrap}
+dd{margin:0}dd.date{font-weight:700}
+@media (max-width:420px){dl{grid-template-columns:1fr;gap:2px}dt{margin-top:6px}dt:first-child{margin-top:0}}
+.note{display:flex;gap:6px;color:var(--soft);font-size:14px;margin:0;line-height:1.45}
+.note svg{flex:none;margin-top:3px}
+.actions{display:flex;flex-direction:column;gap:6px;margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--field);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.btn:hover{background:#13633b}
+.offline{font-size:14px;color:var(--soft);margin:0;text-align:center}
+details summary{cursor:pointer;min-height:40px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600;color:var(--link);list-style:none;font-size:15px}
+details summary::-webkit-details-marker{display:none}
+details summary svg{transition:transform .2s}details[open] summary svg{transform:rotate(180deg)}
+.howto h4{margin:8px 0 4px;font-size:14px;color:var(--soft);font-weight:700}
+.check{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:6px;font-size:15px}
+.check li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}
+.check li::before{content:"";width:16px;height:16px;border:2px solid #2f9a5a;border-radius:3px;margin-top:4px}
+.scam{display:flex;gap:6px;font-size:13.5px;padding:8px 10px;background:#fff6d6;color:#4a3a00;margin:8px 0 0}
+.empty{padding:18px;border:1.5px dashed var(--line);color:var(--soft);background:var(--card)}
+.bars{display:grid;gap:2px;background:var(--card);box-shadow:var(--shadow);padding:10px 14px}
+.bar{display:grid;grid-template-columns:minmax(8em,11em) minmax(0,1fr) 2.2em;gap:12px;align-items:center;background:none;border:0;color:inherit;text-align:start;padding:6px 4px;cursor:pointer;min-height:44px;font-size:15px}
+.bar:hover{background:var(--tint)}
+.bar .track{height:12px;border-radius:2px;background:var(--tint);overflow:hidden}
+.bar .fill{display:block;height:100%;background:linear-gradient(90deg,#2f9a5a,var(--leaf))}
+.bar b{text-align:end}.bar.zero b,.bar.zero span{color:var(--soft)}
+.list{background:var(--card);box-shadow:var(--shadow)}
+.li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px;border-top:1px solid var(--line)}
+.li:first-child{border-top:0}.li p{margin:0}.li .t{font-weight:600;line-height:1.35}.li .m{color:var(--soft);font-size:14px}
+.li a{white-space:nowrap;font-weight:700;font-size:14.5px}
+
+/* how + about */
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.how div{background:var(--card);box-shadow:var(--shadow);padding:22px}
+.how b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1d1600;font-weight:800;font-size:18px;margin-bottom:10px}
+.how h3{margin:0 0 4px;font-size:18px}.how p{margin:0;color:var(--soft);font-size:15px}
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start;background:var(--card);box-shadow:var(--shadow);padding:clamp(20px,3vw,30px);border-left:6px solid var(--field)}
+.avatar{width:68px;height:68px;border-radius:50%;background:var(--field);display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:26px}
+.about p{margin:0 0 10px}
+.about .btn{background:#0a66c2;font-size:14.5px;min-height:40px;display:inline-flex}
+.about .btn:hover{background:#0958a8}
+@media (max-width:520px){.about{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--field2);color:#c9e2d1;font-size:14.5px;margin-top:56px}
+.fcols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:28px;padding-block:40px 28px}
+@media (max-width:760px){.fcols{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:16px;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:#e3efe7}
+footer p{margin:0 0 8px}
+.fbar{border-top:1px solid rgb(255 255 255/.12);padding-block:16px;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<header class="band">
-  <div class="wrap">
-    <h1>कृषि खबर नेपाल <span style="font-weight:400">Krishi Khabar Nepal</span></h1>
-    <p>तपाईंको जिल्लामा अहिले कुन कृषि अनुदान खुला छ, कति पाइन्छ र कहिलेसम्म निवेदन दिने। Farm subsidies and grants open near you, from official notices.</p>
-  </div>
-  <svg viewBox="0 0 420 180" aria-hidden="true">
-    <path d="M0 150 Q105 120 210 140 T420 130 V180 H0Z" fill="#0b3d24"/>
-    <path d="M0 165 Q120 145 240 160 T420 155 V180 H0Z" fill="#082f1b"/>
-    <g stroke="#7cc576" stroke-width="3" fill="none" stroke-linecap="round">
-      <path d="M60 150 Q62 110 70 80"/><path d="M90 148 Q86 112 78 86"/><path d="M120 146 Q124 104 132 74"/>
-      <path d="M300 136 Q302 100 312 70"/><path d="M330 134 Q326 98 318 76"/><path d="M360 132 Q364 96 372 66"/>
-    </g>
-    <g fill="#f2b705"><ellipse cx="70" cy="78" rx="6" ry="12" transform="rotate(15 70 78)"/><ellipse cx="78" cy="84" rx="5" ry="11" transform="rotate(-20 78 84)"/><ellipse cx="132" cy="72" rx="6" ry="12" transform="rotate(18 132 72)"/><ellipse cx="312" cy="68" rx="6" ry="12" transform="rotate(16 312 68)"/><ellipse cx="318" cy="74" rx="5" ry="11" transform="rotate(-18 318 74)"/><ellipse cx="372" cy="64" rx="6" ry="12" transform="rotate(18 372 64)"/></g>
-    <circle cx="230" cy="44" r="22" fill="#f2b705" opacity=".85"/>
-  </svg>
-</header>
+<a class="skip" href="#main">Skip to main content</a>
 
-<div class="band pick">
-  <div class="wrap">
-    <p class="label">१. प्रदेश छान्नुहोस् · Pick your province</p>
-    <div class="provs" id="provs"></div>
-    <div class="row">
-      <div>
-        <label class="label" for="dist">२. जिल्ला छान्नुहोस् · Pick your district</label>
-        <select id="dist" disabled><option value="">पहिले प्रदेश छान्नुहोस् · Pick a province first</option></select>
+<div class="util"><div class="wrap">
+  <p><span class="dot"></span><span>स्वतन्त्र र नि:शुल्क सूचना सेवा · An independent, free information service, not a government office</span></p>
+  <nav aria-label="Utility"><a href="#how">कसरी काम गर्छ · How it works</a><a href="#about">बारे · About</a></nav>
+</div></div>
+
+<header class="mast"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Krishi Khabar Nepal home" id="top">
+    <svg width="50" height="50" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f4d2e"/><path d="M16 26V10" stroke="#7cc576" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="12" cy="13" rx="3.2" ry="6" fill="#f2b705" transform="rotate(-25 12 13)"/><ellipse cx="20" cy="13" rx="3.2" ry="6" fill="#f2b705" transform="rotate(25 20 13)"/><ellipse cx="12.5" cy="20" rx="2.6" ry="5" fill="#7cc576" transform="rotate(-35 12.5 20)"/><ellipse cx="19.5" cy="20" rx="2.6" ry="5" fill="#7cc576" transform="rotate(35 19.5 20)"/></svg>
+    <span><b>कृषि खबर नेपाल</b><small>Krishi Khabar Nepal · Farm subsidy notices</small></span>
+  </a>
+  <form class="search" role="search" id="sform">
+    <label class="skip" for="q">Search notices</label>
+    <input id="q" type="search" placeholder="सूचना खोज्नुहोस् · Search notices" autocomplete="off">
+    <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
+  </form>
+</div></header>
+
+<nav class="nav" aria-label="Main"><div class="wrap"><ul>
+  <li><a href="#top" class="on">गृहपृष्ठ · Home</a></li>
+  <li><a href="#dates">महत्वपूर्ण मिति · Important dates</a></li>
+  <li><a href="#tools">सेवाहरू · Tools</a></li>
+  <li><a href="#finder">अनुदान खोज · Find subsidies</a></li>
+  <li><a href="#how">निवेदन कसरी · How to apply</a></li>
+  <li><a href="#about">बारे · About</a></li>
+</ul></div></nav>
+
+<main id="main">
+<section class="hero" aria-label="Introduction">
+  <img src="hero-paddy-pokhara.jpg" alt="Ripening rice field in Pokhara with the Annapurna mountains behind" fetchpriority="high">
+  <div class="wrap"><div class="in">
+    <p class="kicker"><i></i><span id="upd">अपडेट हुँदै · Updating…</span></p>
+    <h1>तपाईंको जिल्लामा <em>खुला कृषि अनुदान</em>, एकै ठाउँमा</h1>
+    <p class="lead">Farm subsidies and grants open near you, gathered from official government notices across all 7 provinces. कति पाइन्छ, कसले निवेदन दिन मिल्छ र अन्तिम मिति कहिले।</p>
+    <div class="ctas">
+      <a class="cta p" href="#finder">अनुदान खोज्नुहोस् · Find subsidies <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg></a>
+      <a class="cta s" href="#dates">महत्वपूर्ण मिति · Important dates</a>
+    </div>
+  </div></div>
+  <p class="credit">Photo: <a href="https://unsplash.com/photos/NqgeETELodA" target="_blank" rel="noopener">Nirajan Dhakal / Unsplash</a></p>
+</section>
+
+<div class="wrap">
+  <div class="duo">
+    <div class="box" id="news"><h2>ताजा खबर · Latest notices</h2><ul id="newsList"><li><span class="d">…</span><span>Loading</span></li></ul><a class="more" href="#finder">सबै सूचना हेर्नुहोस् · View all notices →</a></div>
+    <div class="box gold" id="dates"><h2>महत्वपूर्ण मिति · Important dates</h2><ul id="dateList"><li><span class="d">…</span><span>Loading</span></li></ul><a class="more" href="#finder">आफ्नो जिल्ला हेर्नुहोस् · Check your district →</a></div>
+  </div>
+
+  <section class="blk" id="tools">
+    <span class="eyebrow"></span>
+    <h2 class="big">कृषि खबर सेवाहरू · Krishi Khabar tools</h2>
+    <p class="sub">किसानलाई चाहिने जानकारी छिटो पत्ता लगाउनुहोस् · Quick ways to find what you need.</p>
+    <div class="tools">
+      <a class="tool" href="#finder"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5Z"/></svg></span><h3>आफ्नो क्षेत्रको अनुदान · Subsidies near you</h3><p>Pick your province and district to see what is open for you now.</p><span class="go">खोज्नुहोस् · Find →</span></a>
+      <a class="tool" href="#dates"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm1 5h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg></span><h3>छिट्टै बन्द हुने · Closing soon</h3><p>The nearest deadlines across Nepal, so you never miss the last date.</p><span class="go">मिति हेर्नुहोस् · View →</span></a>
+      <a class="tool" href="#how"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2h6v2h4v18H5V4h4V2Zm0 4H7v14h10V6h-2v2H9V6Zm1.5 9.6-2.1-2.1 1.4-1.4.7.7 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg></span><h3>निवेदन चेकलिस्ट · How to apply</h3><p>Papers to collect and steps to follow, with a checklist on every notice.</p><span class="go">सिक्नुहोस् · Learn →</span></a>
+      <a class="tool" href="#" data-kind="loan"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 2 7v2h20V7L12 2ZM4 11v7H3v3h18v-3h-1v-7h-3v7h-2v-7h-2v7h-2v-7H8v7H6v-7H4Z"/></svg></span><h3>ऋण र बीमा अनुदान · Loan and insurance help</h3><p>Interest subsidy on farm loans and premium subsidy on crop and livestock insurance.</p><span class="go">हेर्नुहोस् · View →</span></a>
+    </div>
+  </section>
+
+  <section class="blk" id="finder">
+    <span class="eyebrow"></span>
+    <h2 class="big">आफ्नो क्षेत्रको अनुदान खोज्नुहोस् · Find subsidies in your area</h2>
+    <p class="sub">Notices from federal, province and district offices, sorted by the nearest deadline.</p>
+    <div class="finder">
+      <div class="form">
+        <p class="step"><b>१</b>प्रदेश छान्नुहोस् · Pick your province</p>
+        <div class="chips" id="provs"></div>
+        <div class="row">
+          <div class="grow">
+            <label class="step" for="dist"><b>२</b>जिल्ला छान्नुहोस् · Pick your district</label>
+            <select id="dist" disabled><option value="">पहिले प्रदेश छान्नुहोस् · Pick a province first</option></select>
+          </div>
+          <div class="toggle" role="group" aria-label="Show">
+            <button id="showOpen" aria-pressed="true">खुला मात्र · Open now</button>
+            <button id="showAll" aria-pressed="false">सबै · All this year</button>
+          </div>
+        </div>
+        <p class="step"><b>३</b>तपाईं को हो? · Who are you?</p>
+        <div class="chips" id="types"></div>
+        <p class="safe"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg><span>कृषि खबर नेपालले अनुदानका लागि कुनै पैसा लिँदैन। निवेदन सरकारी कार्यालयमा मात्र दिनुहोस्। · We never take money for grants. Apply only at the official office.</span></p>
       </div>
-      <div class="toggle" role="group" aria-label="Show">
-        <button id="showOpen" aria-pressed="true">खुला मात्र · Open</button>
-        <button id="showAll" aria-pressed="false">सबै · All this year</button>
+      <figure>
+        <img src="rice-planting-dhading.jpg" alt="Women planting rice seedlings in a terraced paddy field in Dhading" loading="lazy">
+        <figcaption>Rice planting in Dhading. Photo: <a href="https://unsplash.com/photos/CtfkWvFalPU" target="_blank" rel="noopener">Bob Frewin / Unsplash</a></figcaption>
+      </figure>
+    </div>
+    <div id="out"><p class="sub">सूचना लोड हुँदै · Loading notices…</p></div>
+  </section>
+
+  <section class="blk" id="how">
+    <span class="eyebrow"></span>
+    <h2 class="big">निवेदन कसरी दिने · How to apply</h2>
+    <p class="sub">तीन चरणमा आफ्नो अनुदान पत्ता लगाउनुहोस् · Find and apply for your subsidy in three steps.</p>
+    <div class="how">
+      <div><b>१</b><h3>क्षेत्र छान्नुहोस् · Pick your area</h3><p>Choose your province and district, and what kind of farmer you are.</p></div>
+      <div><b>२</b><h3>खुला सूचना हेर्नुहोस् · See what's open</h3><p>Check the amount, who can apply and the last date. Open the original notice to confirm.</p></div>
+      <div><b>३</b><h3>कार्यालयमा निवेदन दिनुहोस् · Apply at the office</h3><p>Collect the papers on the checklist and apply at the government office before the last date. Keep your receipt.</p></div>
+    </div>
+  </section>
+
+  <section class="blk" id="about">
+    <span class="eyebrow"></span>
+    <h2 class="big">बारे · About Krishi Khabar Nepal</h2>
+    <div class="about">
+      <div class="avatar" aria-hidden="true">अ</div>
+      <div>
+        <p>कृषि खबर नेपाल एक नि:शुल्क र स्वतन्त्र परियोजना हो। संघ, प्रदेश र जिल्लाका कृषि अनुदान सूचनाहरू एकै ठाउँमा राखिन्छ, ताकि कुनै किसानले अन्तिम मिति नछुटाऊन्।</p>
+        <p>Krishi Khabar Nepal is a free, independent project by <strong>Abdhesh Kushwaha</strong>, an agriculture graduate from Nepal. It brings federal, provincial and district subsidy notices into one place, so no farmer misses a deadline. It is not a government office and never asks for money.</p>
+        <a class="btn" href="https://www.linkedin.com/in/abdheshsingh-agri/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>LinkedIn मा जोडिनुहोस् · Connect on LinkedIn</a>
       </div>
     </div>
-    <p class="label" style="margin-top:16px">३. तपाईं को हो? · Who are you?</p>
-    <div class="provs" id="types"></div>
-  </div>
+  </section>
 </div>
-<div class="safe">कृषि खबर नेपालले अनुदानका लागि कुनै पैसा लिँदैन। निवेदन सम्बन्धित सरकारी कार्यालयमा मात्र दिनुहोस्। · Krishi Khabar Nepal never takes money for grants. Apply only at the official office.</div>
+</main>
 
-<main class="band"><div class="wrap" id="out"><p class="sub">Loading notices…</p></div></main>
-
-<footer class="band"><div class="wrap">
-  <p>Data from official government notice pages, last checked <span id="checked"></span> BS. Always read the original notice before you apply. Krishi Khabar Nepal is an independent, free service and is not a government office.</p>
-  <p>Krishi Khabar Nepal, made by Abdhesh Kushwaha.</p>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div>
+      <h3>कृषि खबर नेपाल · Krishi Khabar Nepal</h3>
+      <p>Open farm subsidy and grant notices from across Nepal, in one place. Data last checked <span id="checked"></span>.</p>
+      <p>Always read the original notice before you apply. This is an independent, free service, not a government office.</p>
+    </div>
+    <div>
+      <h3>पृष्ठहरू · Pages</h3>
+      <ul><li><a href="#finder">Find subsidies</a></li><li><a href="#dates">Important dates</a></li><li><a href="#how">How to apply</a></li><li><a href="#about">About</a></li></ul>
+    </div>
+    <div>
+      <h3>स्रोतहरू · Sources</h3>
+      <ul><li>Ministry of Agriculture and Livestock Development</li><li>Provincial agriculture ministries and directorates</li><li>District agriculture and livestock offices</li><li>Nepal Rastra Bank</li></ul>
+    </div>
+  </div>
+  <div class="fbar"><span>© २०८३ Krishi Khabar Nepal · Made by Abdhesh Kushwaha</span><span>Photos from Unsplash, used under the Unsplash License</span></div>
 </div></footer>
 
 <script>
@@ -126,43 +369,65 @@ const PROV=[
 ["Sudurpashchim","सुदूरपश्चिम",[["Achham","अछाम"],["Baitadi","बैतडी"],["Bajhang","बझाङ"],["Bajura","बाजुरा"],["Dadeldhura","डडेल्धुरा"],["Darchula","दार्चुला"],["Doti","डोटी"],["Kailali","कैलाली"],["Kanchanpur","कञ्चनपुर"]]]
 ];
 const NEP=Object.fromEntries(PROV.flatMap(p=>[[p[0],p[1]],...p[2]]));
-const ST={open:["खुला · Open","open"],closed:["बन्द · Closed","closed"],ongoing:["चालु · Ongoing",""],announced:["घोषणा मात्र · Announced",""],check:["जाँच्दै · Being checked",""]};
+const ST={open:["खुला · Open","open"],closed:["बन्द · Closed","closed"],ongoing:["चालु · Ongoing","later"],announced:["घोषणा मात्र · Announced",""],check:["विवरण जाँच्दै · Details being checked",""]};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
+const ND="०१२३४५६७८९",nd=s=>String(s).replace(/\d/g,d=>ND[d]);
+const MON=[["बैशाख","Baishakh"],["जेठ","Jestha"],["असार","Ashar"],["साउन","Shrawan"],["भदौ","Bhadra"],["असोज","Asoj"],["कात्तिक","Kartik"],["मंसिर","Mangsir"],["पुस","Poush"],["माघ","Magh"],["फागुन","Falgun"],["चैत","Chaitra"]];
+const bsParts=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");if(!m)return null;const M=MON[+m[2]-1];return M?{y:m[1],m:M,d:+m[3]}:null};
+const bsDate=(s,short)=>{const p=bsParts(s);if(!p)return null;return short?`${p.m[0]} ${nd(p.d)} · ${p.m[1]} ${p.d}`:`${p.m[0]} ${nd(p.d)}, ${nd(p.y)} · ${p.m[1]} ${p.d}, ${p.y}`};
 const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
 const parseAD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],m[2]-1,+m[3]):null};
-let rows=[],prov="",dist="",openOnly=true;
-try{const s=JSON.parse(localStorage.getItem("kc-pick")||"{}");prov=s.prov||"";dist=s.dist||""}catch(e){}
+const isInfo=r=>/report|procedure|concept/i.test(r.kind);
+const noAmt=s=>!s||s=="-"||/^(check (pdf|notice)|not stated|not shown|see the original notice)$/i.test(s);
+let rows=[],prov="",dist="",openOnly=true,ftype="",q="",kindF="";
+try{const s=JSON.parse(localStorage.getItem("kc-pick")||"{}");prov=s.prov||"";dist=s.dist||"";ftype=s.ftype||""}catch(e){}
 
-function parseCSV(t){const out=[];let row=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=""}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);f="";if(row.length>1)out.push(row);row=[]}else f+=c}if(f||row.length){row.push(f);out.push(row)}const h=out.shift();return out.map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]||"").trim()])))}
-
+function parseCSV(t){const out=[];let row=[],f="",qq=false;for(let i=0;i<t.length;i++){const c=t[i];if(qq){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else qq=false}else f+=c}else if(c=='"')qq=true;else if(c==','){row.push(f);f=""}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);f="";if(row.length>1)out.push(row);row=[]}else f+=c}if(f||row.length){row.push(f);out.push(row)}const h=out.shift();return out.map(r=>Object.fromEntries(h.map((k,i)=>[k,(r[i]||"").trim()])))}
 function live(r){const d=parseAD(r.deadline_ad);let s=r.status;let days=null;if(d){days=Math.round((d-today)/864e5);if(days<0)s="closed"}return {...r,_s:s,_days:days}}
+
+const I={
+  cal:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z"/></svg>',
+  who:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.4 0-8 2.2-8 5v3h16v-3c0-2.8-3.6-5-8-5Z"/></svg>',
+  off:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 2 7v2h20V7L12 2ZM4 11v7H3v3h18v-3h-1v-7h-3v7h-2v-7h-2v7h-2v-7H8v7H6v-7H4Z"/></svg>',
+  info:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg>',
+  down:'<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg>',
+  ext:'<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 3h7v7h-2V6.4l-9.3 9.3-1.4-1.4L17.6 5H14V3ZM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>',
+  ok:'<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m9 16.2-4.2-4.2-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2Z"/></svg>'
+};
 
 function card(r){
   const st=ST[r._s]||ST.check;
+  const soon=r._s=="open"&&r._days!=null&&r._days<=7;
   let tags=`<span class="tag ${st[1]}">${st[0]}</span>`;
-  if(r._s=="open"&&r._days!=null)tags+=`<span class="tag ${r._days<=7?"soon":""}">${r._days==0?"आज अन्तिम दिन · Last day today":`${r._days} दिन बाँकी · ${r._days} days left`}</span>`;
-  tags+=r.confirmed=="yes"?`<span class="tag">सरकारी साइटमा पुष्टि · Confirmed</span>`:`<span class="tag warn">पुष्टि हुन बाँकी · Not yet confirmed</span>`;
-  const f=[["के का लागि · For",r.kind],["कति · How much",r.support],["कसले · Who can apply",r.who_can_apply],["अन्तिम मिति · Last date",r.deadline_bs],["कार्यालय · Office",r.office]].filter(x=>x[1]&&!/^check (pdf|notice)$/i.test(x[1])&&x[1]!="-");
+  if(r._s=="open"&&r._days!=null)tags+=`<span class="tag ${soon?"soon":"later"}">${r._days==0?"आज अन्तिम दिन · Last day today":`${nd(r._days)} दिन बाँकी · ${r._days} days left`}</span>`;
+  tags+=r.confirmed=="yes"?`<span class="tag ok">${I.ok}सरकारी सूचना · Official notice</span>`:`<span class="tag warn">पुष्टि हुन बाँकी · To be confirmed</span>`;
+  const amt=noAmt(r.support)?`<div class="amt none"><small>कति पाइन्छ · How much</small><strong>रकम मूल सूचनामा हेर्नुहोस् · See the original notice</strong></div>`:`<div class="amt"><small>कति पाइन्छ · How much</small><strong>${esc(r.support)}</strong></div>`;
+  const date=bsDate(r.deadline_bs);
+  const f=[[I.who+"कसले · Who",r.who_can_apply,""],[I.cal+"अन्तिम मिति · Last date",date||r.deadline_bs,date?"date":""],[I.off+"कार्यालय · Office",r.office,""]].filter(x=>x[1]&&!/^(check (pdf|notice)|not stated on list page|not stated|not shown)$/i.test(x[1])&&x[1]!="-");
   const url=safeUrl(r.link);
-  return `<article class="card"><div class="tags">${tags}</div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}<dl>${f.map(x=>`<dt>${esc(x[0])}</dt><dd>${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="en">${esc(r.notes)}</p>`:""}${checklist(r)}<p class="scam">सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। आफ्नो लागत हिस्सा सूचनामा लेखे अनुसार मात्र तिर्नुहोस्। · No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.</p>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">मूल सूचना हेर्नुहोस् · Original notice →</a>`:`<p class="en">मूल सूचना अनलाइन छैन (${esc(r.source)}) · Original not online yet</p>`}</article>`;
+  return `<article class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">मूल सूचना हेर्नुहोस् · Original notice ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet (${esc(r.source)})</p>`}${checklist(r)}</div></article>`;
 }
 const STEPS=["मूल सूचना पढेर आफू योग्य छु कि छैन हेर्नुहोस् · Read the original notice and check you qualify","तल लेखिएका कागजात जम्मा गर्नुहोस् · Collect the papers","सूचनाले मागेमा वडा वा पालिकाको सिफारिस लिनुहोस् · Get a ward or palika recommendation if the notice asks","अन्तिम मितिभित्र कार्यालयमा बुझाउनुहोस् र दर्ता रसिद लिनुहोस् · Submit at the office before the last date and keep the receipt"];
+const SCAM=`<p class="scam">⚠ <span>सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। · No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.</span></p>`;
 function checklist(r){
-  if(r._s=="closed"||!/call|award|application/i.test(r.kind))return "";
+  if(r._s=="closed"||!/call|award|application|demand/i.test(r.kind))return "";
   const P=(r.papers||"").split("|").filter(Boolean),S=(r.steps||"").split("|").filter(Boolean);
   const li=a=>a.map(x=>`<li>${esc(x)}</li>`).join("");
-  return `<details${r._s=="open"?" open":""}><summary>निवेदन चेकलिस्ट · How to apply</summary><h4>कागजात · Papers</h4><ul class="check">${P.length?li(P):`<li>सूचनामा लेखिएका कागजात · As listed in the notice</li>`}</ul><h4>चरण · Steps</h4><ul class="check">${li(S.length?S:STEPS)}</ul></details>`;
+  return `<details class="howto"><summary>कसरी निवेदन दिने · How to apply ${I.down}</summary><h4>कागजात · Papers</h4><ul class="check">${P.length?li(P):`<li>सूचनामा लेखिएका कागजात · As listed in the notice</li>`}</ul><h4>चरण · Steps</h4><ul class="check">${li(S.length?S:STEPS)}</ul>${SCAM}</details>`;
 }
 const TYPES=[["","सबै","All"],["crops","बाली","Crops"],["livestock","पशुपालन","Livestock"],["fish","माछा","Fish"],["women","महिला","Women"],["youth","युवा","Youth"],["group","समूह/सहकारी","Group or co-op"]];
-let ftype="";
-try{ftype=JSON.parse(localStorage.getItem("kc-pick")||"{}").ftype||""}catch(e){}
 const fits=r=>!ftype||!r.for_whom||r.for_whom.split(/\s+/).includes(ftype);
 function order(a,b){const k=r=>r._s=="open"?0:r._s=="ongoing"?1:r._s=="announced"||r._s=="check"?2:3;return k(a)-k(b)||((a._days??999)-(b._days??999))}
+const count=(n,o)=>`${nd(n)} ${o?"खुला वा चालु · open or ongoing":"सूचना · notices"}`;
 function block(title,sub,list){
   const show=list.filter(r=>!openOnly||r._s!="closed").sort(order);
-  return `<section><h2>${title}</h2><p class="sub">${sub} · ${show.length} ${openOnly?"खुला वा चालु · open or ongoing":"सूचना · notices"}</p>${show.length?`<div class="grid">${show.map(card).join("")}</div>`:`<div class="none">अहिले यहाँ खुला सूचना छैन। · Nothing open here right now. Check back, or switch to “All this year”.</div>`}</section>`;
+  return `<section><h2>${title}</h2><p class="sub">${sub} · ${count(show.length,openOnly)}</p>${show.length?`<div class="grid">${show.map(card).join("")}</div>`:`<div class="empty">अहिले यहाँ खुला सूचना छैन। · Nothing open here right now. Check back soon, or switch to “All this year”.</div>`}</section>`;
+}
+function reports(list){
+  if(!list.length)return "";
+  return `<section><h2>प्रतिवेदन र नियम · Reports and rules</h2><p class="sub">कार्यविधि, तथ्याङ्क र कम्पनीका लागि सूचना · Procedures, data and calls for companies</p><div class="list">${list.map(r=>{const u=safeUrl(r.link);return `<div class="li"><div><p class="t">${esc(r.title_ne||r.title_en)}</p><p class="m">${esc(r.title_ne?r.title_en+" · ":"")}${esc(r.office)}</p></div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">हेर्नुहोस् · View →</a>`:""}</div>`}).join("")}</div></section>`;
 }
 function render(){
   document.querySelectorAll("#provs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p==prov));
@@ -172,27 +437,51 @@ function render(){
   sel.innerHTML=P?`<option value="">सबै जिल्ला · Whole province</option>`+P[2].map(d=>`<option value="${d[0]}">${d[1]} · ${d[0]}</option>`).join(""):`<option value="">पहिले प्रदेश छान्नुहोस् · Pick a province first</option>`;
   sel.value=dist;
   $("showOpen").setAttribute("aria-pressed",openOnly);$("showAll").setAttribute("aria-pressed",!openOnly);
-  const L=rows.map(live).filter(fits);const nat=L.filter(r=>r.province=="All");
+  const all=rows.map(live).filter(fits);
+  const info=all.filter(isInfo),L=all.filter(r=>!isInfo(r));
   let h="";
-  if(!P){
-    const open=L.filter(r=>r._s=="open"&&r._days!=null).sort(order).slice(0,6);
-    const counts=PROV.map(p=>[p,L.filter(r=>r.province==p[0]&&r._s=="open").length]);
-    const max=Math.max(1,...counts.map(c=>c[1]));
-    h+=`<section><h2>प्रदेश अनुसार खुला सूचना · Open notices by province</h2><p class="sub">थिच्नुहोस् र आफ्नो जिल्ला छान्नुहोस् · Tap one to choose your district</p><div class="bars">${counts.map(([p,n])=>`<button class="bar" data-p="${p[0]}"><span>${p[1]} · ${p[0]}</span><i style="width:${Math.max(4,n/max*100)}%"></i><b>${n}</b></button>`).join("")}</div></section>`;
-    h+=`<section><h2>छिट्टै बन्द हुने · Closing soon across Nepal</h2><p class="sub">अन्तिम मिति नजिक भएका · Nearest deadlines first</p><div class="grid">${open.map(card).join("")}</div></section>`;
-    h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+  if(q){
+    const w=q.toLowerCase().split(/\s+/).filter(Boolean);
+    const hit=all.filter(r=>{const t=[r.title_ne,r.title_en,r.office,r.kind,r.support,r.who_can_apply,r.district,r.province,NEP[r.district]||"",NEP[r.province]||""].join(" ").toLowerCase();return w.every(x=>t.includes(x))});
+    h+=`<section><h2>खोज नतिजा · Search results for “${esc(q)}”</h2><p class="sub">${nd(hit.length)} सूचना भेटियो · ${hit.length} notices found · <a href="#" id="clearq">खोज हटाउनुहोस् · Clear search</a></p>${hit.length?`<div class="grid">${hit.sort(order).map(card).join("")}</div>`:`<div class="empty">केही भेटिएन। अर्को शब्दले खोज्नुहोस्। · Nothing found. Try another word, like a district or crop.</div>`}</section>`;
+  }else if(kindF=="loan"){
+    const hit=L.filter(r=>/loan|insurance/i.test(r.kind));
+    h+=`<section><h2>ऋण र बीमा अनुदान · Loan and insurance help</h2><p class="sub">${nd(hit.length)} सूचना · notices · <a href="#" id="clearq">सबै सूचना हेर्नुहोस् · Show all notices</a></p><div class="grid">${hit.sort(order).map(card).join("")}</div></section>`;
   }else{
-    const pr=L.filter(r=>r.province==prov);
-    if(dist){const D=NEP[dist];h+=block(`${D} जिल्ला · ${dist} district`,"यो जिल्लाका कार्यालयबाट · From offices in this district",pr.filter(r=>r.district==dist))}
-    else{const ds=pr.filter(r=>r.district!="All");h+=block(`${P[1]} प्रदेशका जिल्लाहरू · Districts in ${P[0]}`,"जिल्ला कार्यालयका सूचना · From district offices",ds)}
-    h+=block(`${P[1]} प्रदेश · ${P[0]} Province`,"पूरै प्रदेशका लागि · For the whole province",pr.filter(r=>r.district=="All"));
-    h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+    const nat=L.filter(r=>r.province=="All");
+    if(!P){
+      const counts=PROV.map(p=>[p,L.filter(r=>r.province==p[0]&&r._s=="open").length]);
+      const max=Math.max(1,...counts.map(c=>c[1]));
+      h+=`<section><h2>प्रदेश अनुसार खुला सूचना · Open notices by province</h2><p class="sub">थिच्नुहोस् र आफ्नो जिल्ला छान्नुहोस् · Tap a province to choose your district</p><div class="bars">${counts.map(([p,n])=>`<button class="bar${n?"":" zero"}" data-p="${p[0]}"><span>${p[1]} · ${p[0]}</span><span class="track"><i class="fill" style="width:${n/max*100}%"></i></span><b>${nd(n)}</b></button>`).join("")}</div></section>`;
+      const open=L.filter(r=>r._s=="open"&&r._days!=null).sort(order).slice(0,6);
+      h+=`<section><h2>छिट्टै बन्द हुने · Closing soon across Nepal</h2><p class="sub">अन्तिम मिति नजिक भएका पहिले · Nearest deadlines first</p>${open.length?`<div class="grid">${open.map(card).join("")}</div>`:`<div class="empty">अहिले कुनै खुला सूचना छैन। · Nothing open right now.</div>`}</section>`;
+      h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+    }else{
+      const pr=L.filter(r=>r.province==prov);
+      if(dist){const D=NEP[dist];h+=block(`${D} जिल्ला · ${dist} district`,"यो जिल्लाका कार्यालयबाट · From offices in this district",pr.filter(r=>r.district==dist))}
+      else{const ds=pr.filter(r=>r.district!="All");h+=block(`${P[1]} प्रदेशका जिल्लाहरू · Districts in ${P[0]}`,"जिल्ला कार्यालयका सूचना · From district offices",ds)}
+      h+=block(`${P[1]} प्रदेश · ${P[0]} Province`,"पूरै प्रदेशका लागि · For the whole province",pr.filter(r=>r.district=="All"));
+      h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+    }
+    h+=reports(info.filter(r=>!P||r.province=="All"||r.province==prov));
   }
   $("out").innerHTML=h;
-  document.querySelectorAll(".bar").forEach(b=>b.onclick=()=>pick(b.dataset.p));
+  document.querySelectorAll(".bar").forEach(b=>b.onclick=()=>{pick(b.dataset.p);$("finder").scrollIntoView({block:"start"})});
+  const c=$("clearq");if(c)c.onclick=e=>{e.preventDefault();q="";kindF="";$("q").value="";render()};
   try{localStorage.setItem("kc-pick",JSON.stringify({prov,dist,ftype}))}catch(e){}
 }
-function pick(p){prov=p;dist="";render();$("dist").focus()}
+function home(){
+  const L=rows.map(live).filter(r=>!isInfo(r));
+  const dl=L.filter(r=>r._s=="open"&&r._days!=null).sort((a,b)=>a._days-b._days).slice(0,5);
+  $("dateList").innerHTML=dl.length?dl.map(r=>{const p=bsParts(r.deadline_bs);return `<li><span class="d ${r._days<=7?"urgent":""}">${p?`${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d} · ${r._days==0?"today":r._days+" days left"}</small>`:esc(r.deadline_bs)}</span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(NEP[r.district]||NEP[r.province]||"राष्ट्रव्यापी")} · ${esc(r.office)}</span></span></li>`}).join(""):`<li><span class="d">—</span><span>अहिले कुनै खुला सूचना छैन · Nothing open right now</span></li>`;
+  const nw=L.filter(r=>r._s!="closed"&&bsParts(r.published_bs)).sort((a,b)=>b.published_bs.slice(0,10).localeCompare(a.published_bs.slice(0,10))).slice(0,5);
+  $("newsList").innerHTML=nw.map(r=>{const p=bsParts(r.published_bs);return `<li><span class="d">${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d}, ${p.y}</small></span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(r.office)}</span></span></li>`}).join("");
+  document.querySelectorAll(".box a.t").forEach(a=>a.onclick=e=>{const r=rows.find(x=>x.id==a.dataset.id);if(!r)return;q="";kindF="";if(r.province!="All"){prov=r.province;dist=r.district!="All"?r.district:""}else{prov="";dist=""}openOnly=true;render()});
+  const c=rows[0]?.checked_bs||"";
+  $("upd").textContent=bsDate(c)?`अपडेट: ${bsDate(c,true)} · ${nd(L.filter(r=>r._s=="open").length)} खुला · ${L.filter(r=>r._s=="open").length} open now`:"";
+  $("checked").textContent=bsDate(c)||c;
+}
+function pick(p){prov=p;dist="";q="";kindF="";render()}
 $("provs").innerHTML=PROV.map(p=>`<button data-p="${p[0]}" aria-pressed="false">${p[1]} · ${p[0]}</button>`).join("");
 $("provs").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.p==prov?"":b.dataset.p)};
 $("types").innerHTML=TYPES.map(x=>`<button data-t="${x[0]}" aria-pressed="false">${x[1]} · ${x[2]}</button>`).join("");
@@ -200,7 +489,12 @@ $("types").onclick=e=>{const b=e.target.closest("button");if(b){ftype=b.dataset.
 $("dist").onchange=e=>{dist=e.target.value;render()};
 $("showOpen").onclick=()=>{openOnly=true;render()};
 $("showAll").onclick=()=>{openOnly=false;render()};
-fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);$("checked").textContent=rows[0]?.checked_bs||"";render()}).catch(()=>{$("out").innerHTML=`<div class="none">Couldn't load notices.csv.</div>`});
+$("sform").onsubmit=e=>{e.preventDefault();q=$("q").value.trim();kindF="";render();$("finder").scrollIntoView({block:"start"})};
+document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF="loan";q="";render();$("finder").scrollIntoView({block:"start"})};
+const navLinks=[...document.querySelectorAll(".nav a")];
+const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur))},{passive:true});
+fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">सूचना लोड हुन सकेन · Couldn't load the notices. Please refresh.</div>`});
 }
 </script>
 </body>
