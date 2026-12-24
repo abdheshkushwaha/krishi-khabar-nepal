@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abdhesh102-alt.github.io/krishi-khabar-nepal/sitemap.xml
+Sitemap: https://abdheshkushwaha.github.io/krishi-khabar-nepal/sitemap.xml
