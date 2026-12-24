@@ -61,14 +61,15 @@ button,select,input{font:inherit}
 .nav{background:var(--nav);position:sticky;top:0;z-index:20;box-shadow:0 2px 6px rgb(0 0 0/.12)}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
+.nav li{flex:none}
 .nav a{display:block;color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;padding:13px 16px;white-space:nowrap;border-bottom:3px solid transparent}
 .nav a:hover,.nav a.on{background:rgb(255 255 255/.08);border-bottom-color:var(--gold)}
 
 /* hero */
 .hero{position:relative;min-height:clamp(400px,52vw,540px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#123d27}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(9 52 30/.94) 0%,rgb(9 52 30/.78) 38%,rgb(9 52 30/.15) 72%,transparent 100%)}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-block:48px}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-block:48px 96px}
 .hero .in{max-width:600px}
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#e7f3ea;background:rgb(255 255 255/.12);border:1px solid rgb(255 255 255/.22);border-radius:999px;padding:4px 12px;margin:0 0 16px}
 .kicker i{width:8px;height:8px;border-radius:50%;background:var(--leaf)}
@@ -79,11 +80,12 @@ button,select,input{font:inherit}
 .cta{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:6px;font-weight:700;text-decoration:none;font-size:16px}
 .cta.p{background:var(--gold);color:#1d1600}.cta.p:hover{background:#ffc928}
 .cta.s{border:2px solid #fff;color:#fff}.cta.s:hover{background:rgb(255 255 255/.12)}
-.credit{position:absolute;right:10px;bottom:8px;z-index:1;font-size:11.5px;color:rgb(255 255 255/.75)}
+.credit{position:absolute;right:10px;top:8px;margin:0;z-index:1;font-size:11.5px;color:rgb(255 255 255/.75)}
 .credit a{color:inherit}
 @media (max-width:700px){
   .hero::after{background:linear-gradient(180deg,rgb(9 52 30/.55) 0%,rgb(9 52 30/.9) 60%,rgb(9 52 30/.96) 100%)}
-  .hero{min-height:480px;align-items:flex-end}
+  .hero{min-height:520px;align-items:flex-end}
+  .hero .wrap{padding-block:40px 84px}
   .mast .wrap{min-height:0}
   .search{flex:1 1 100%}
   .util nav{display:none}
