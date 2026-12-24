@@ -62,6 +62,8 @@ button,select,input{font:inherit}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
 .nav li{flex:none}
+.nav .wrap{position:relative}
+@media (max-width:700px){.nav .wrap{padding-inline:0}.nav ul{padding-inline:6px}.nav .wrap::after{content:"";position:absolute;right:0;top:0;bottom:0;width:28px;pointer-events:none;background:linear-gradient(90deg,rgb(20 96 58/0),var(--nav))}.nav a{font-size:15px;padding:12px 13px}}
 .nav a{display:block;color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;padding:13px 16px;white-space:nowrap;border-bottom:3px solid transparent}
 .nav a:hover,.nav a.on{background:rgb(255 255 255/.08);border-bottom-color:var(--gold)}
 
@@ -147,8 +149,8 @@ select:disabled{opacity:.6}
 .safe{display:flex;gap:10px;align-items:flex-start;background:#fff6d6;color:#4a3a00;border-left:4px solid var(--gold);padding:10px 14px;font-size:14.5px;font-weight:500;margin:0}
 .safe svg{flex:none;margin-top:2px}
 @media (max-width:640px){
-  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}
-  .chips::-webkit-scrollbar{display:none}
+  .chips{gap:8px}
+  .chips button{flex:0 0 auto;padding:6px 12px;font-size:14.5px}
   .toggle{flex:1 1 100%}.toggle button{flex:1}
 }
 
@@ -493,9 +495,9 @@ $("showOpen").onclick=()=>{openOnly=true;render()};
 $("showAll").onclick=()=>{openOnly=false;render()};
 $("sform").onsubmit=e=>{e.preventDefault();q=$("q").value.trim();kindF="";render();$("finder").scrollIntoView({block:"start"})};
 document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF="loan";q="";render();$("finder").scrollIntoView({block:"start"})};
-const navLinks=[...document.querySelectorAll(".nav a")];
+const navLinks=[...document.querySelectorAll(".nav a")];let lastNav=null;
 const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
-addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur))},{passive:true});
+addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur));if(cur!=lastNav){lastNav=cur;const ul=cur.closest("ul");ul.scrollTo({left:cur.parentNode.offsetLeft-16,behavior:"smooth"})}},{passive:true});
 fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">सूचना लोड हुन सकेन · Couldn't load the notices. Please refresh.</div>`});
 }
 </script>
