@@ -156,7 +156,10 @@ select:disabled{opacity:.6}
 }
 
 /* results */
-#out{padding-top:36px}
+#out{padding-top:36px;scroll-margin-top:56px}
+.card{scroll-margin-top:70px}
+@keyframes flash{0%,60%{box-shadow:0 0 0 4px var(--gold)}100%{box-shadow:var(--shadow)}}
+.card.flash{animation:flash 2.4s ease-out}
 #out section{margin-bottom:44px}
 #out h2{font-size:clamp(22px,2.8vw,28px);line-height:1.2;margin:0 0 4px;font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;align-items:start}
@@ -414,7 +417,7 @@ function card(r){
   const date=bsDate(r.deadline_bs);
   const f=[[I.who+"कसले · Who",r.who_can_apply,""],[I.cal+"अन्तिम मिति · Last date",date||r.deadline_bs,date?"date":""],[I.off+"कार्यालय · Office",r.office,""]].filter(x=>x[1]&&!/^(check (pdf|notice)|not stated on list page|not stated|not shown)$/i.test(x[1])&&x[1]!="-");
   const url=safeUrl(r.link);
-  return `<article class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">मूल सूचना हेर्नुहोस् · Original notice ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet (${esc(r.source)})</p>`}${checklist(r)}</div></article>`;
+  return `<article id="n-${esc(r.id)}" class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">मूल सूचना हेर्नुहोस् · Original notice ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet (${esc(r.source)})</p>`}${checklist(r)}</div></article>`;
 }
 const STEPS=["मूल सूचना पढेर आफू योग्य छु कि छैन हेर्नुहोस् · Read the original notice and check you qualify","तल लेखिएका कागजात जम्मा गर्नुहोस् · Collect the papers","सूचनाले मागेमा वडा वा पालिकाको सिफारिस लिनुहोस् · Get a ward or palika recommendation if the notice asks","अन्तिम मितिभित्र कार्यालयमा बुझाउनुहोस् र दर्ता रसिद लिनुहोस् · Submit at the office before the last date and keep the receipt"];
 const SCAM=`<p class="scam">⚠ <span>सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। · No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.</span></p>`;
@@ -483,7 +486,7 @@ function home(){
   $("dateList").innerHTML=dl.length?dl.map(r=>{const p=bsParts(r.deadline_bs);return `<li><span class="d ${r._days<=7?"urgent":""}">${p?`${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d} · ${r._days==0?"today":r._days+" days left"}</small>`:esc(r.deadline_bs)}</span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(NEP[r.district]||NEP[r.province]||"राष्ट्रव्यापी")} · ${esc(r.office)}</span></span></li>`}).join(""):`<li><span class="d">—</span><span>अहिले कुनै खुला सूचना छैन · Nothing open right now</span></li>`;
   const nw=L.filter(r=>r._s!="closed"&&bsParts(r.published_bs)).sort((a,b)=>b.published_bs.slice(0,10).localeCompare(a.published_bs.slice(0,10))).slice(0,5);
   $("newsList").innerHTML=nw.map(r=>{const p=bsParts(r.published_bs);return `<li><span class="d">${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d}, ${p.y}</small></span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(r.office)}</span></span></li>`}).join("");
-  document.querySelectorAll(".box a.t").forEach(a=>a.onclick=e=>{const r=rows.find(x=>x.id==a.dataset.id);if(!r)return;q="";kindF="";if(r.province!="All"){prov=r.province;dist=r.district!="All"?r.district:""}else{prov="";dist=""}openOnly=true;render()});
+  document.querySelectorAll(".box a.t").forEach(a=>a.onclick=e=>{const r=rows.find(x=>x.id==a.dataset.id);if(!r)return;q="";kindF="";if(r.province!="All"){prov=r.province;dist=r.district!="All"?r.district:""}else{prov="";dist=""}openOnly=true;ftype="";e.preventDefault();render();const el=document.getElementById("n-"+r.id);if(el){el.scrollIntoView({block:"start"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}else $("finder").scrollIntoView({block:"start"})});
   const c=rows[0]?.checked_bs||"";
   $("upd").textContent=bsDate(c)?`अपडेट: ${bsDate(c,true)} · ${nd(L.filter(r=>r._s=="open").length)} खुला · ${L.filter(r=>r._s=="open").length} open now`:"";
   $("checked").textContent=bsDate(c)||c;
@@ -496,8 +499,8 @@ $("types").onclick=e=>{const b=e.target.closest("button");if(b){ftype=b.dataset.
 $("dist").onchange=e=>{dist=e.target.value;render()};
 $("showOpen").onclick=()=>{openOnly=true;render()};
 $("showAll").onclick=()=>{openOnly=false;render()};
-$("sform").onsubmit=e=>{e.preventDefault();q=$("q").value.trim();kindF="";render();$("finder").scrollIntoView({block:"start"})};
-document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF="loan";q="";render();$("finder").scrollIntoView({block:"start"})};
+$("sform").onsubmit=e=>{e.preventDefault();q=$("q").value.trim();kindF="";render();$("out").scrollIntoView({block:"start"})};
+document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF="loan";q="";render();$("out").scrollIntoView({block:"start"})};
 const navLinks=[...document.querySelectorAll(".nav a")];let lastNav=null;
 const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
 addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur));if(cur!=lastNav){lastNav=cur;const ul=cur.closest("ul");ul.scrollTo({left:cur.parentNode.offsetLeft-16,behavior:"smooth"})}},{passive:true});
