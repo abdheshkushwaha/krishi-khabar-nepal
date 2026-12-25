@@ -8,7 +8,7 @@
 <meta name="claude:search" content="Krishi Khabar Nepal is a bilingual Nepali and English website listing open agriculture subsidy and grant notices in Nepal. Visitors pick a province, district and farmer type to see open programmes with amounts, last dates, checklists and links to original notices. It has a photo banner of a rice field, a latest notices box, an important dates box, tool cards and a search, in deep green with gold, like a farm services portal.">
 <meta name="description" content="Open agriculture subsidies and grants in Nepal, by province and district, with amounts, who can apply, last dates and links to the official notices.">
 <meta property="og:title" content="Krishi Khabar Nepal: farm subsidies open near you">
-<meta property="og:description" content="Open agriculture subsidy and grant notices we have found in Nepal, by province and district, with links to official notices where available. Free and independent.">
+<meta property="og:description" content="Every open agriculture subsidy and grant notice in Nepal, by province and district, linked to the official notice. Free and independent.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdheshkushwaha.github.io/krishi-khabar-nepal/">
 <meta property="og:image" content="https://abdheshkushwaha.github.io/krishi-khabar-nepal/og.png">
@@ -228,14 +228,19 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{color:#e3efe7}
 footer p{margin:0 0 8px}
 .fbar{border-top:1px solid rgb(255 255 255/.12);padding-block:16px;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.en-short{display:none}
+@media (max-width:640px){.util .en-long{display:none}.util .en-short{display:inline}}
+.card dl{grid-template-columns:1fr;gap:2px}
+.card dt{margin-top:8px;font-size:14px}.card dt:first-of-type{margin-top:0}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
 <div class="util"><div class="wrap">
-  <p><span class="dot"></span><span>स्वतन्त्र र नि:शुल्क सूचना सेवा · An independent, free information service, not a government office</span></p>
-  <nav aria-label="Utility"><a href="#how">कसरी काम गर्छ · How it works</a><a href="#about">बारे · About</a></nav>
+  <p><span class="dot"></span><span>स्वतन्त्र र नि:शुल्क सूचना सेवा · <span class="en-long">An independent, free information service, not a government office</span><span class="en-short">Independent and free</span></span></p>
+  <nav aria-label="Utility"><a href="#how">निवेदन कसरी · How to apply</a><a href="#about">बारे · About</a></nav>
 </div></div>
 
 <header class="mast"><div class="wrap">
@@ -357,11 +362,11 @@ footer p{margin:0 0 8px}
     </div>
     <div>
       <h3>पृष्ठहरू · Pages</h3>
-      <ul><li><a href="#finder">Find subsidies</a></li><li><a href="#dates">Important dates</a></li><li><a href="#how">How to apply</a></li><li><a href="#about">About</a></li></ul>
+      <ul><li><a href="#finder">अनुदान खोज · Find subsidies</a></li><li><a href="#dates">महत्वपूर्ण मिति · Important dates</a></li><li><a href="#how">निवेदन कसरी · How to apply</a></li><li><a href="#about">बारे · About</a></li></ul>
     </div>
     <div>
       <h3>स्रोतहरू · Sources</h3>
-      <ul><li>Ministry of Agriculture and Livestock Development</li><li>Provincial agriculture ministries and directorates</li><li>District agriculture and livestock offices</li><li>Nepal Rastra Bank</li></ul>
+      <ul><li>कृषि, वन तथा पर्यावरण मन्त्रालय · Ministry of Agriculture, Forest and Environment</li><li>प्रदेशका कृषि मन्त्रालय र निर्देशनालय · Provincial agriculture ministries and directorates</li><li>जिल्लाका कृषि र पशु सेवा कार्यालय · District agriculture and livestock offices</li><li>नेपाल राष्ट्र बैंक · Nepal Rastra Bank</li></ul>
     </div>
   </div>
   <div class="fbar"><span>© २०८३ Krishi Khabar Nepal · Made by Abdhesh Kushwaha</span><span>Farm photos from Unsplash, used under the Unsplash License</span></div>
