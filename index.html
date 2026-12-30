@@ -185,6 +185,8 @@ dd{margin:0}dd.date{font-weight:700}
 @media (max-width:420px){dl{grid-template-columns:1fr;gap:2px}dt{margin-top:6px}dt:first-child{margin-top:0}}
 .note{display:flex;gap:6px;color:var(--soft);font-size:14px;margin:0;line-height:1.45}
 .note svg{flex:none;margin-top:3px}
+.srcline{display:flex;gap:6px;align-items:flex-start;color:var(--soft);font-size:13px;margin:0;line-height:1.45}
+.srcline svg{flex:none;margin-top:2px}
 .actions{display:flex;flex-direction:column;gap:6px;margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:6px;background:var(--field);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
 .btn:hover{background:#13633b}
@@ -425,6 +427,15 @@ const I={
   ok:'<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m9 16.2-4.2-4.2-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2Z"/></svg>'
 };
 
+function srcLine(r){
+  const u=safeUrl(r.link);let host="";
+  try{host=u?new URL(u).hostname.replace(/^www\./,""):""}catch(e){}
+  const from=(host&&/\.gov\.np$|nrb\.org\.np$/.test(host))?host:(r.source||host);
+  const p=bsParts(r.checked_bs);
+  const when=p?`जाँचिएको · Checked ${p.m[0]} ${nd(p.d)} · ${p.m[1]} ${p.d}`:"";
+  if(!from&&!when)return "";
+  return `<p class="srcline">${I.ok}<span>${from?`स्रोत · Source: ${esc(from)}`:""}${from&&when?" · ":""}${when}</span></p>`;
+}
 function card(r){
   const st=ST[r._s]||ST.check;
   const soon=r._s=="open"&&r._days!=null&&r._days<=7;
@@ -435,7 +446,7 @@ function card(r){
   const date=bsDate(r.deadline_bs);
   const f=[[I.who+"कसले · Who",r.who_can_apply,""],[I.cal+"अन्तिम मिति · Last date",date||r.deadline_bs,date?"date":""],[I.off+"कार्यालय · Office",r.office,""]].filter(x=>x[1]&&!/^(check (pdf|notice)|not stated on list page|not stated|not shown)$/i.test(x[1])&&x[1]!="-");
   const url=safeUrl(r.link);
-  return `<article id="n-${esc(r.id)}" class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${/\.gov\.np\/|nrb\.org\.np\//.test(url)?"मूल सूचना हेर्नुहोस् · Original notice":"स्रोत हेर्नुहोस् · View source"} ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet (${esc(r.source)})</p>`}${checklist(r)}</div></article>`;
+  return `<article id="n-${esc(r.id)}" class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}${srcLine(r)}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${/\.gov\.np\/|nrb\.org\.np\//.test(url)?"मूल सूचना हेर्नुहोस् · Original notice":"स्रोत हेर्नुहोस् · View source"} ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet</p>`}${checklist(r)}</div></article>`;
 }
 const STEPS=["मूल सूचना पढेर आफू योग्य छु कि छैन हेर्नुहोस् · Read the original notice and check you qualify","तल लेखिएका कागजात जम्मा गर्नुहोस् · Collect the papers","सूचनाले मागेमा वडा वा पालिकाको सिफारिस लिनुहोस् · Get a ward or palika recommendation if the notice asks","अन्तिम मितिभित्र कार्यालयमा बुझाउनुहोस् र दर्ता रसिद लिनुहोस् · Submit at the office before the last date and keep the receipt"];
 const SCAM=`<p class="scam">⚠ <span>सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। · No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.</span></p>`;
