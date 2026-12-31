@@ -70,6 +70,7 @@ button,select,input{font:inherit}
 .nav .wrap{position:relative}
 @media (max-width:700px){.nav .wrap{padding-inline:0}.nav ul{padding-inline:6px}.nav .wrap::after{content:"";position:absolute;right:0;top:0;bottom:0;width:28px;pointer-events:none;background:linear-gradient(90deg,rgb(20 96 58/0),var(--nav))}.nav a{font-size:15px;padding:12px 13px}}
 .nav a{display:block;color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;padding:13px 16px;white-space:nowrap;border-bottom:3px solid transparent}
+@media (min-width:861px){.nav a{padding:13px 10px;font-size:15px}}
 .nav a:hover,.nav a.on{background:rgb(255 255 255/.08);border-bottom-color:var(--gold)}
 
 /* hero */
@@ -199,6 +200,44 @@ details summary svg{transition:transform .2s}details[open] summary svg{transform
 .check li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px}
 .check li::before{content:"";width:16px;height:16px;border:2px solid #2f9a5a;border-radius:3px;margin-top:4px}
 .scam{display:flex;gap:6px;font-size:13.5px;padding:8px 10px;background:#fff6d6;color:#4a3a00;margin:8px 0 0}
+.ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 12px}
+.pdate{display:inline-flex;align-items:center;gap:8px;background:var(--tint);color:var(--field);font-weight:700;padding:6px 12px;font-size:14.5px}
+.ptable{width:100%;border-collapse:collapse;background:var(--card);box-shadow:var(--shadow);font-size:15px}
+.ptable th,.ptable td{padding:9px 12px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+.ptable th:first-child,.ptable td:first-child{text-align:left;white-space:normal}
+.ptable thead th{white-space:normal;background:var(--field);color:#fff;font-weight:700;font-size:13.5px;border-top:0}
+.ptable td small{display:block;color:var(--soft);font-size:12.5px}
+.ptable td.avg{font-weight:700}
+.ptable tr.grp td{background:var(--tint);font-weight:700;color:var(--field);text-align:left}
+.pwrap{overflow-x:auto}
+.pbox{background:var(--card);box-shadow:var(--shadow)}
+.pbox summary{min-height:50px;padding:8px 16px}
+.pbox .chips{padding:14px 16px 0;margin-bottom:12px}
+.pmore{display:flex;width:100%;align-items:center;justify-content:center;min-height:46px;border:0;border-top:1px solid var(--line);background:none;color:var(--link);font-weight:700;font-size:15px;cursor:pointer}
+.pmore:hover{background:var(--tint)}
+.pbox .ptable{box-shadow:none}
+.how2>div{display:flex;flex-direction:column;gap:6px}
+.how2 .lede{margin:0;color:var(--soft);font-size:15px;line-height:1.45}
+.how2 details{margin-top:6px;border-top:1px solid var(--line)}
+.how2 summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;justify-content:flex-start;color:var(--link);font-weight:700;font-size:15px;min-height:44px;padding:0}
+.how2 summary::-webkit-details-marker{display:none}
+.how2 summary svg{transition:transform .15s}
+.how2 details[open] summary svg{transform:rotate(180deg)}
+.how2 details[open] summary .rm-open{display:none}.how2 details:not([open]) summary .rm-close{display:none}
+.pnote{color:var(--soft);font-size:14px;margin:10px 0 0}
+.how2{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:22px}
+.how2>div{background:var(--card);box-shadow:var(--shadow);padding:20px 22px}
+.how2 h3{margin:0 0 10px;font-size:18px;line-height:1.3}
+.how2 ul{margin:0;padding-left:20px}.how2 li{margin:0 0 6px;line-height:1.45}
+.how2 li small{display:block;color:var(--soft);font-size:13.5px}
+.how2 .warn{border-top:4px solid var(--red)}
+.khabar{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.post{background:var(--card);box-shadow:var(--shadow);padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.post h3{margin:0;font-size:19px;line-height:1.3}.post p{margin:0}
+.post .d{color:var(--soft);font-size:14px;font-weight:600}
+.post .src{font-size:14px;color:var(--soft)}
+.post.draft{border:2px dashed var(--red)}
+.dtag{align-self:flex-start;background:var(--redbg);color:var(--red);font-weight:700;font-size:13px;padding:3px 9px}
 .empty{padding:18px;border:1.5px dashed var(--line);color:var(--soft);background:var(--card)}
 .bars{display:grid;gap:2px;background:var(--card);box-shadow:var(--shadow);padding:10px 14px}
 .bar{display:grid;grid-template-columns:minmax(8em,11em) minmax(0,1fr) 2.2em;gap:12px;align-items:center;background:none;border:0;color:inherit;text-align:start;padding:6px 4px;cursor:pointer;min-height:44px;font-size:15px}
@@ -270,6 +309,7 @@ footer p{margin:0 0 8px}
   <li><a href="#dates">महत्वपूर्ण मिति · Important dates</a></li>
   <li><a href="#tools">सेवाहरू · Tools</a></li>
   <li><a href="#finder">अनुदान खोज · Find subsidies</a></li>
+  <li><a href="#prices">बजार भाउ · Market prices</a></li>
   <li><a href="#how">निवेदन कसरी · How to apply</a></li>
   <li><a href="#about">बारे · About</a></li>
 </ul></div></nav>
@@ -337,6 +377,15 @@ footer p{margin:0 0 8px}
     <div id="out"><p class="sub">सूचना लोड हुँदै · Loading notices…</p></div>
   </section>
 
+  <section class="blk" id="prices">
+    <span class="eyebrow"></span>
+    <h2 class="big">कालीमाटी बजार भाउ · Kalimati market prices</h2>
+    <p class="sub">काठमाडौंको कालीमाटी बजारको थोक भाउ · Wholesale rates at Kalimati market, Kathmandu, per kg unless shown. Shop prices are higher.</p>
+    <div class="ptools"><span class="pdate" id="pdate">भाउ लोड हुँदै · Loading prices…</span><a href="https://kalimatimarket.gov.np/price" target="_blank" rel="noopener">पूरा सूची कालीमाटीमा · Full list on Kalimati's site →</a></div>
+    <div class="pbox"><div class="chips" id="ptabs" role="group" aria-label="Price group"></div><div class="pwrap"><table class="ptable"><thead><tr><th>उपज · Item</th><th>न्यूनतम · Min</th><th>अधिकतम · Max</th><th>औसत · Average</th></tr></thead><tbody id="pbody"></tbody></table></div><button type="button" class="pmore" id="pmore" hidden></button></div>
+    <p class="pnote">स्रोत · Source: kalimatimarket.gov.np. Item names in Nepali are as Kalimati lists them. This is a short list of common items; Kalimati lists over 100.</p>
+  </section>
+
   <section class="blk" id="how">
     <span class="eyebrow"></span>
     <h2 class="big">निवेदन कसरी दिने · How to apply</h2>
@@ -345,6 +394,50 @@ footer p{margin:0 0 8px}
       <div><b>१</b><h3>क्षेत्र छान्नुहोस् · Pick your area</h3><p>Choose your province and district, and what kind of farmer you are.</p></div>
       <div><b>२</b><h3>खुला सूचना हेर्नुहोस् · See what's open</h3><p>Check the amount, who can apply and the last date. Open the original notice to confirm.</p></div>
       <div><b>३</b><h3>कार्यालयमा निवेदन दिनुहोस् · Apply at the office</h3><p>Collect the papers on the checklist and apply at the government office before the last date. Keep your receipt.</p></div>
+    </div>
+    <div class="how2">
+      <div>
+        <h3>प्रायः माग गरिने कागजात · Papers often asked for</h3>
+        <p class="lede">Citizenship copy, land papers, registration and a ward recommendation are the most common.</p>
+        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <ul>
+          <li>नागरिकताको प्रतिलिपि<small>Citizenship certificate copy</small></li>
+          <li>जग्गाधनी प्रमाणपुर्जा वा जग्गा भाडा सम्झौता<small>Land ownership certificate (lalpurja) or land lease agreement</small></li>
+          <li>फर्म, समूह वा सहकारी दर्ता र नवीकरण<small>Farm, group or co-op registration, renewed this year</small></li>
+          <li>प्यान र कर चुक्ता प्रमाणपत्र<small>PAN and tax clearance, when the notice asks</small></li>
+          <li>वडा कार्यालयको सिफारिस<small>Recommendation from your ward office</small></li>
+          <li>प्रस्ताव वा व्यवसाय योजना<small>Proposal or business plan, for proposal calls</small></li>
+          <li>आफ्नो लागत हिस्सा तिर्ने प्रतिबद्धता<small>A signed promise to pay your share of the cost</small></li>
+        </ul>
+        <p class="pnote">Every notice has its own list. The checklist under each notice shows it, so follow that first.</p></details>
+      </div>
+      <div>
+        <h3>कुन कार्यालयमा जाने · Which office to go to</h3>
+        <p class="lede">Crops go to the district agriculture office, livestock and fish to the livestock service centre.</p>
+        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <ul>
+          <li>Crops, fruit, vegetables and machines<small>Usually your district agriculture office. In some provinces it is called the Agriculture Knowledge Centre.</small></li>
+          <li>Livestock, poultry and fish<small>Usually the veterinary hospital and livestock service centre for your district.</small></li>
+          <li>Small local grants<small>The agriculture or livestock branch of your municipality or rural municipality.</small></li>
+          <li>Bigger projects and zones<small>The province directorate or ministry, or the National Agriculture Modernization Programme unit for your area.</small></li>
+        </ul>
+        <p class="pnote">The notice always names the office. Apply only there.</p></details>
+      </div>
+      <div class="warn">
+        <h3>निवेदन किन अस्वीकृत हुन्छ · Common reasons applications are turned down</h3>
+        <p class="lede">Late forms, missing papers and land not in your name are the usual reasons.</p>
+        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <ul>
+          <li>अन्तिम मितिपछि बुझाएको<small>Handed in after the last date</small></li>
+          <li>कागजात नपुगेको वा म्याद सकिएको<small>A paper is missing, unsigned or out of date, like a registration not renewed</small></li>
+          <li>जग्गा निवेदकको नाममा नभएको<small>The land is not in the applicant's name, or the lease is too short</small></li>
+          <li>तोकिएको भन्दा कम क्षेत्रफल<small>The farm is smaller than the minimum in the notice</small></li>
+          <li>पहिले नै उही अनुदान पाएको<small>The same grant was received before, and the notice says once only</small></li>
+          <li>गलत कार्यालय वा कार्यक्रममा निवेदन<small>Applied to the wrong office or the wrong programme</small></li>
+          <li>प्रस्ताव अधुरो<small>The proposal has no clear costs, or no plan for your share</small></li>
+        </ul>
+        <p class="pnote">This is general advice. Your notice's own rules always come first.</p></details>
+      </div>
     </div>
   </section>
 
@@ -533,6 +626,21 @@ document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF=
 const navLinks=[...document.querySelectorAll(".nav a")];let lastNav=null;
 const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
 addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur));if(cur!=lastNav){lastNav=cur;const ul=cur.closest("ul");ul.scrollTo({left:cur.parentNode.offsetLeft-16,behavior:"smooth"})}},{passive:true});
+const UNIT={kg:"के.जी. · kg",dozen:"दर्जन · dozen",piece:"गोटा · piece"};
+const rs=v=>{const n=+v;return isNaN(n)?esc(v):"रू "+nd(n%1?n.toFixed(2):n)};
+fetch("prices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const p=parseCSV(t);if(!p.length)throw 0;
+  const d=bsDate(p[0].date_bs);const bp=bsParts(p[0].date_bs);$("pdate").textContent=bp?`${bp.m[0]} ${nd(bp.d)} को भाउ · Prices on ${bp.m[1]} ${bp.d}, ${bp.y}`:p[0].date_bs;
+  const G={veg:"तरकारी · Vegetables",fruit:"फलफूल · Fruit",fish:"माछा · Fish"};let g="",h="";
+  const groups=[...new Set(p.map(r=>r.group))];
+  p.forEach(r=>{
+    h+=`<tr data-g="${esc(r.group)}"><td>${esc(r.name_ne)}<small>${esc(r.name_en)}${r.unit!="kg"?" · "+esc(UNIT[r.unit]||r.unit):""}</small></td><td>${rs(r.min)}</td><td>${rs(r.max)}</td><td class="avg">${rs(r.avg)}</td></tr>`});
+  $("pbody").innerHTML=h;
+  $("ptabs").innerHTML=groups.map(x=>`<button type="button" data-g="${esc(x)}" aria-pressed="false">${G[x]||esc(x)}</button>`).join("");
+  const PREV=5;let curG="",full=false;
+  const showG=x=>{curG=x;let i=0,n=0;document.querySelectorAll("#pbody tr").forEach(tr=>{const m=tr.dataset.g==x;if(m)n++;tr.hidden=!m||(!full&&++i>PREV)});document.querySelectorAll("#ptabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g==x));const mb=$("pmore");mb.hidden=n<=PREV;mb.textContent=full?"कम देखाउनुहोस् · Show fewer":`सबै ${nd(n)} हेर्नुहोस् · Show all ${n} ↓`};
+  showG(groups[0]);$("ptabs").onclick=e=>{const b=e.target.closest("button");if(b){full=false;showG(b.dataset.g)}};$("pmore").onclick=()=>{full=!full;showG(curG)}}).catch(()=>{$("pdate").textContent="भाउ लोड हुन सकेन · Couldn't load prices"});
+if($("kbody"))fetch("khabar.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const k=parseCSV(t);
+  $("kbody").innerHTML=k.length?k.map(r=>{const u=safeUrl(r.source_url),d=bsDate(r.date_bs);return `<article class="post${r.draft=="yes"?" draft":""}">${r.draft=="yes"?`<span class="dtag">DRAFT · Abdhesh to rewrite before live</span>`:""}<span class="d">${d||esc(r.date_bs)}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p>${r.source_name?`<p class="src">स्रोत · Source: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source_name)}</a>`:esc(r.source_name)}</p>`:""}</article>`}).join(""):`<div class="empty">पहिलो खबर छिट्टै · First post coming soon.</div>`}).catch(()=>{$("kbody").innerHTML=`<div class="empty">खबर लोड हुन सकेन · Couldn't load the news.</div>`});
 fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">सूचना लोड हुन सकेन · Couldn't load the notices. Please refresh.</div>`});
 }
 </script>
