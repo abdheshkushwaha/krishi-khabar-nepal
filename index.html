@@ -300,7 +300,7 @@ html.le .L-ne,html.ln .L-en{display:none!important}
 .ocard .how{margin:0;font-size:14px;color:var(--soft)}
 #otabs button small{font-weight:400;margin-left:4px}
 </style>
-<script>(function(){var l;try{l=localStorage.getItem("kc-lang")}catch(e){}if(l!="ne"&&l!="en")l=/^en\b/i.test(navigator.language||"")?"en":"ne";var h=document.documentElement;h.lang=l;h.classList.add(l=="ne"?"ln":"le");window.KC_LANG=l})();</script>
+<script>(function(){var l;try{l=localStorage.getItem("kc-lang")}catch(e){}if(l!="ne"&&l!="en")l="ne";var h=document.documentElement;h.lang=l;h.classList.add(l=="ne"?"ln":"le");window.KC_LANG=l})();</script>
 </head>
 <body>
 <a class="skip" href="#main"><span class="L-ne">मुख्य भागमा जानुहोस्</span><span class="L-en">Skip to main content</span></a>
@@ -664,7 +664,7 @@ const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filte
 addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur));if(cur!=lastNav){lastNav=cur;const ul=cur.closest("ul");ul.scrollTo({left:cur.parentNode.offsetLeft-16,behavior:"smooth"})}},{passive:true});
 const UNIT={kg:["के.जी.","kg"],dozen:["दर्जन","dozen"],piece:["गोटा","piece"]};
 const rs=v=>{const n=+v;return isNaN(n)?esc(v):T("रू ","Rs ")+nd(n%1?n.toFixed(2):n)};
-function loadPrices(){fetch("prices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const p=parseCSV(t);if(!p.length)throw 0;
+function loadPrices(){fetch("prices.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const p=parseCSV(t);if(!p.length)throw 0;
   const d=bsDate(p[0].date_bs);const bp=bsParts(p[0].date_bs);$("pdate").textContent=bp?T(`${bp.m[0]} ${nd(bp.d)}, ${nd(bp.y)} को भाउ`,`Prices on ${bp.m[1]} ${bp.d}, ${bp.y} BS`):p[0].date_bs;
   const G={veg:T("तरकारी","Vegetables"),fruit:T("फलफूल","Fruit"),fish:T("माछा","Fish")};let g="",h="";
   const groups=[...new Set(p.map(r=>r.group))];
@@ -689,13 +689,13 @@ function drawOpps(){if(!$("obody"))return;const open=OPP.filter(r=>{const d=pars
  $("otabs").innerHTML=OG.map(g=>{const n=open.filter(r=>r.group==g[0]).length;return `<button type="button" data-g="${g[0]}" aria-pressed="${g[0]==curO}">${T(g[1],g[2])}<small>(${nd(n)})</small></button>`}).join("");
  const list=open.filter(r=>r.group==curO).sort((a,b)=>parseAD(a.double_ad)-parseAD(b.double_ad));
  $("obody").innerHTML=list.length?list.map(oppCard).join(""):`<div class="empty">${T("अहिले यहाँ जाँचिएको खुला अवसर छैन। आधिकारिक सूचना भेटिएपछि यहाँ थपिनेछ।","Nothing checked and open here right now. We add items once we find them on the official notice.")}</div>`}
-function loadOpps(){if(!$("obody"))return;fetch("opportunities.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{OPP=parseCSV(t);drawOpps()}).catch(()=>{$("obody").innerHTML=`<div class="empty">${T("अवसर लोड हुन सकेन","Couldn't load opportunities")}</div>`})}
+function loadOpps(){if(!$("obody"))return;fetch("opportunities.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{OPP=parseCSV(t);drawOpps()}).catch(()=>{$("obody").innerHTML=`<div class="empty">${T("अवसर लोड हुन सकेन","Couldn't load opportunities")}</div>`})}
 if($("otabs"))$("otabs").onclick=e=>{const b=e.target.closest("button");if(b){curO=b.dataset.g;drawOpps()}};
 loadOpps();
 
-if($("kbody"))fetch("khabar.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const k=parseCSV(t);
+if($("kbody"))fetch("khabar.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const k=parseCSV(t);
   $("kbody").innerHTML=k.length?k.map(r=>{const u=safeUrl(r.source_url),d=bsDate(r.date_bs);return `<article class="post${r.draft=="yes"?" draft":""}">${r.draft=="yes"?`<span class="dtag">DRAFT · Abdhesh to rewrite before live</span>`:""}<span class="d">${d||esc(r.date_bs)}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p>${r.source_name?`<p class="src">${T("स्रोत","Source")}: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source_name)}</a>`:esc(r.source_name)}</p>`:""}</article>`}).join(""):`<div class="empty">${T("पहिलो खबर छिट्टै","First post coming soon.")}</div>`}).catch(()=>{$("kbody").innerHTML=`<div class="empty">${T("खबर लोड हुन सकेन","Couldn't load the news.")}</div>`});
-fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">${T("सूचना लोड हुन सकेन। पेज फेरि खोल्नुहोस्।","Couldn't load the notices. Please refresh.")}</div>`});
+fetch("notices.csv",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">${T("सूचना लोड हुन सकेन। पेज फेरि खोल्नुहोस्।","Couldn't load the notices. Please refresh.")}</div>`});
 }
 </script>
 </body>
