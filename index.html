@@ -282,175 +282,203 @@ footer p{margin:0 0 8px}
 .card dl{grid-template-columns:1fr;gap:2px}
 .card dt{margin-top:8px;font-size:14px}.card dt:first-of-type{margin-top:0}
 .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+html.le .L-ne,html.ln .L-en{display:none!important}
+.nav .wrap{display:flex;align-items:center}
+.nav ul{flex:1}
+.lang{flex:none;display:flex;margin-left:8px;border:1px solid rgb(255 255 255/.45);border-radius:6px;overflow:hidden}
+.lang button{border:0;background:transparent;color:#fff;font:inherit;font-weight:700;font-size:14px;padding:6px 11px;cursor:pointer;min-height:34px}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--nav)}
+@media (max-width:700px){.nav .wrap::after{right:118px}.lang{margin-right:8px}.lang button{padding:6px 9px;font-size:13.5px}}
+.ocard{background:var(--card);border-top:4px solid #2f9a5a;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px}
+.ocard .org{font-size:14px;color:var(--soft);margin:0;font-weight:700}
+.ocard h3{margin:0;font-size:18px;line-height:1.35}
+.ocard .lvl{margin:0;font-size:15px}
+.ocard .dl{margin:0;padding:10px 12px;background:#f4f8f2;border-left:3px solid #2f9a5a;font-size:15px;line-height:1.5}
+.ocard .dl b{display:block}
+.ocard .dl .past{color:var(--soft);text-decoration:line-through}
+.ocard .dl.soon{border-left-color:#c0392b;background:#fdf2f0}
+.ocard .how{margin:0;font-size:14px;color:var(--soft)}
+#otabs button small{font-weight:400;margin-left:4px}
 </style>
+<script>(function(){var l;try{l=localStorage.getItem("kc-lang")}catch(e){}if(l!="ne"&&l!="en")l=/^en\b/i.test(navigator.language||"")?"en":"ne";var h=document.documentElement;h.lang=l;h.classList.add(l=="ne"?"ln":"le");window.KC_LANG=l})();</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
+<a class="skip" href="#main"><span class="L-ne">मुख्य भागमा जानुहोस्</span><span class="L-en">Skip to main content</span></a>
 
 <div class="util"><div class="wrap">
-  <p><span class="dot"></span><span>स्वतन्त्र र नि:शुल्क सूचना सेवा · <span class="en-long">An independent, free information service, not a government office</span><span class="en-short">Independent and free</span></span></p>
-  <nav aria-label="Utility"><a href="#how">निवेदन कसरी · How to apply</a><a href="#about">बारे · About</a></nav>
+  <p><span class="dot"></span><span><span class="L-ne">स्वतन्त्र र नि:शुल्क सूचना सेवा, सरकारी कार्यालय होइन</span><span class="L-en"><span class="en-long">An independent, free information service, not a government office</span><span class="en-short">Independent and free</span></span></span></p>
+  <nav aria-label="Utility"><a href="#how"><span class="L-ne">निवेदन कसरी</span><span class="L-en">How to apply</span></a><a href="#about"><span class="L-ne">बारे</span><span class="L-en">About</span></a></nav>
 </div></div>
 
 <header class="mast"><div class="wrap">
   <a class="brand" href="#top" aria-label="Krishi Khabar Nepal home" id="top">
     <svg width="50" height="50" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f4d2e"/><path d="M16 26V10" stroke="#7cc576" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="12" cy="13" rx="3.2" ry="6" fill="#f2b705" transform="rotate(-25 12 13)"/><ellipse cx="20" cy="13" rx="3.2" ry="6" fill="#f2b705" transform="rotate(25 20 13)"/><ellipse cx="12.5" cy="20" rx="2.6" ry="5" fill="#7cc576" transform="rotate(-35 12.5 20)"/><ellipse cx="19.5" cy="20" rx="2.6" ry="5" fill="#7cc576" transform="rotate(35 19.5 20)"/></svg>
-    <span><b>कृषि खबर नेपाल</b><small>Krishi Khabar Nepal · Farm subsidy notices</small></span>
+    <span><b>कृषि खबर नेपाल</b><small><span class="L-ne">किसानका लागि अनुदान सूचना</span><span class="L-en">Krishi Khabar Nepal · Farm subsidy notices</span></small></span>
   </a>
   <form class="search" role="search" id="sform">
-    <label class="skip" for="q">Search notices</label>
-    <input id="q" type="search" placeholder="सूचना खोज्नुहोस् · Search notices" autocomplete="off">
+    <label class="skip" for="q"><span class="L-ne">सूचना खोज्नुहोस्</span><span class="L-en">Search notices</span></label>
+    <input id="q" type="search" placeholder="सूचना खोज्नुहोस्" autocomplete="off">
     <button type="submit" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2Zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12Z"/></svg></button>
   </form>
 </div></header>
 
 <nav class="nav" aria-label="Main"><div class="wrap"><ul>
-  <li><a href="#top" class="on">गृहपृष्ठ · Home</a></li>
-  <li><a href="#dates">महत्वपूर्ण मिति · Important dates</a></li>
-  <li><a href="#tools">सेवाहरू · Tools</a></li>
-  <li><a href="#finder">अनुदान खोज · Find subsidies</a></li>
-  <li><a href="#prices">बजार भाउ · Market prices</a></li>
-  <li><a href="#how">निवेदन कसरी · How to apply</a></li>
-  <li><a href="#about">बारे · About</a></li>
-</ul></div></nav>
+  <li><a href="#top" class="on"><span class="L-ne">गृहपृष्ठ</span><span class="L-en">Home</span></a></li>
+  <li><a href="#dates"><span class="L-ne">महत्वपूर्ण मिति</span><span class="L-en">Important dates</span></a></li>
+  <li><a href="#tools"><span class="L-ne">सेवाहरू</span><span class="L-en">Tools</span></a></li>
+  <li><a href="#finder"><span class="L-ne">अनुदान खोज</span><span class="L-en">Find subsidies</span></a></li>
+  <li><a href="#prices"><span class="L-ne">बजार भाउ</span><span class="L-en">Market prices</span></a></li>
+  <li><a href="#how"><span class="L-ne">निवेदन कसरी</span><span class="L-en">How to apply</span></a></li>
+  <li><a href="#opps"><span class="L-ne">अवसर</span><span class="L-en">Opportunities</span></a></li>
+  <li><a href="#about"><span class="L-ne">बारे</span><span class="L-en">About</span></a></li>
+</ul><div class="lang" role="group" aria-label="भाषा · Language"><button type="button" data-l="ne" lang="ne">नेपाली</button><button type="button" data-l="en" lang="en">English</button></div></div></nav>
 
 <main id="main">
 <section class="hero" aria-label="Introduction">
   <img src="hero-terraces-own.jpg" alt="Terraced farm fields and village houses on a green hillside near Pokhara" fetchpriority="high">
   <div class="wrap"><div class="in">
-    <p class="kicker"><i></i><span id="upd">अपडेट हुँदै · Updating…</span></p>
-    <h1>तपाईंको जिल्लामा <em>खुला कृषि अनुदान</em>, एकै ठाउँमा</h1>
-    <p class="lead">Farm subsidies and grants open near you, gathered from official government notices across all 7 provinces. कति पाइन्छ, कसले निवेदन दिन मिल्छ र अन्तिम मिति कहिले।</p>
+    <p class="kicker"><i></i><span id="upd"><span class="L-ne">अपडेट हुँदै</span><span class="L-en">Updating…</span></span></p>
+    <h1><span class="L-ne">तपाईंको जिल्लामा <em>खुला कृषि अनुदान</em>, एकै ठाउँमा</span><span class="L-en"><em>Open farm subsidies</em> in your district, all in one place</span></h1>
+    <p class="lead"><span class="L-ne">सातै प्रदेशका सरकारी सूचनाबाट जम्मा गरिएका खुला कृषि अनुदान। कति पाइन्छ, कसले निवेदन दिन मिल्छ र अन्तिम मिति कहिले, सबै एकै ठाउँमा।</span><span class="L-en">Farm subsidies and grants open near you, gathered from government notices across all 7 provinces. See how much you can get, who can apply and the last date.</span></p>
     <div class="ctas">
-      <a class="cta p" href="#finder">अनुदान खोज्नुहोस् · Find subsidies <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg></a>
-      <a class="cta s" href="#dates">महत्वपूर्ण मिति · Important dates</a>
+      <a class="cta p" href="#finder"><span class="L-ne">अनुदान खोज्नुहोस्</span><span class="L-en">Find subsidies</span> <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg></a>
+      <a class="cta s" href="#dates"><span class="L-ne">महत्वपूर्ण मिति</span><span class="L-en">Important dates</span></a>
     </div>
   </div></div>
-  <p class="credit">Photo: Abdhesh Kushwaha</p>
+  <p class="credit"><span class="L-ne">तस्बिर:</span><span class="L-en">Photo:</span> Abdhesh Kushwaha</p>
 </section>
 
 <div class="wrap">
   <div class="duo">
-    <div class="box" id="news"><h2>ताजा खबर · Latest notices</h2><ul id="newsList"><li><span class="d">…</span><span>Loading</span></li></ul><a class="more" href="#finder">सबै सूचना हेर्नुहोस् · View all notices →</a></div>
-    <div class="box gold" id="dates"><h2>महत्वपूर्ण मिति · Important dates</h2><ul id="dateList"><li><span class="d">…</span><span>Loading</span></li></ul><a class="more" href="#finder">आफ्नो जिल्ला हेर्नुहोस् · Check your district →</a></div>
+    <div class="box" id="news"><h2><span class="L-ne">ताजा खबर</span><span class="L-en">Latest notices</span></h2><ul id="newsList"><li><span class="d">…</span><span><span class="L-ne">लोड हुँदै</span><span class="L-en">Loading</span></span></li></ul><a class="more" href="#finder"><span class="L-ne">सबै सूचना हेर्नुहोस्</span><span class="L-en">View all notices →</span></a></div>
+    <div class="box gold" id="dates"><h2><span class="L-ne">महत्वपूर्ण मिति</span><span class="L-en">Important dates</span></h2><ul id="dateList"><li><span class="d">…</span><span><span class="L-ne">लोड हुँदै</span><span class="L-en">Loading</span></span></li></ul><a class="more" href="#finder"><span class="L-ne">आफ्नो जिल्ला हेर्नुहोस्</span><span class="L-en">Check your district →</span></a></div>
   </div>
 
   <section class="blk" id="tools">
     <span class="eyebrow"></span>
-    <h2 class="big">कृषि खबर सेवाहरू · Krishi Khabar tools</h2>
-    <p class="sub">किसानलाई चाहिने जानकारी छिटो पत्ता लगाउनुहोस् · Quick ways to find what you need.</p>
+    <h2 class="big"><span class="L-ne">कृषि खबर सेवाहरू</span><span class="L-en">Krishi Khabar tools</span></h2>
+    <p class="sub"><span class="L-ne">किसानलाई चाहिने जानकारी छिटो पत्ता लगाउनुहोस्</span><span class="L-en">Quick ways to find what you need.</span></p>
     <div class="tools">
-      <a class="tool" href="#finder"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5Z"/></svg></span><h3>आफ्नो क्षेत्रको अनुदान · Subsidies near you</h3><p>Pick your province and district to see what is open for you now.</p><span class="go">खोज्नुहोस् · Find →</span></a>
-      <a class="tool" href="#dates"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm1 5h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg></span><h3>छिट्टै बन्द हुने · Closing soon</h3><p>The nearest deadlines across Nepal, so you never miss the last date.</p><span class="go">मिति हेर्नुहोस् · View →</span></a>
-      <a class="tool" href="#how"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2h6v2h4v18H5V4h4V2Zm0 4H7v14h10V6h-2v2H9V6Zm1.5 9.6-2.1-2.1 1.4-1.4.7.7 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg></span><h3>निवेदन चेकलिस्ट · How to apply</h3><p>Papers to collect and steps to follow, with a checklist on every notice.</p><span class="go">सिक्नुहोस् · Learn →</span></a>
-      <a class="tool" href="#" data-kind="loan"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 2 7v2h20V7L12 2ZM4 11v7H3v3h18v-3h-1v-7h-3v7h-2v-7h-2v7h-2v-7H8v7H6v-7H4Z"/></svg></span><h3>ऋण र बीमा अनुदान · Loan and insurance help</h3><p>Interest subsidy on farm loans and premium subsidy on crop and livestock insurance.</p><span class="go">हेर्नुहोस् · View →</span></a>
+      <a class="tool" href="#finder"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7Zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5Z"/></svg></span><h3><span class="L-ne">आफ्नो क्षेत्रको अनुदान</span><span class="L-en">Subsidies near you</span></h3><p><span class="L-ne">आफ्नो प्रदेश र जिल्ला छानेर अहिले खुला अनुदान हेर्नुहोस्।</span><span class="L-en">Pick your province and district to see what is open for you now.</span></p><span class="go"><span class="L-ne">खोज्नुहोस्</span><span class="L-en">Find →</span></span></a>
+      <a class="tool" href="#dates"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm1 5h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg></span><h3><span class="L-ne">छिट्टै बन्द हुने</span><span class="L-en">Closing soon</span></h3><p><span class="L-ne">देशभरका नजिकका अन्तिम मिति, ताकि कुनै मिति नछुटोस्।</span><span class="L-en">The nearest deadlines across Nepal, so you never miss the last date.</span></p><span class="go"><span class="L-ne">मिति हेर्नुहोस्</span><span class="L-en">View →</span></span></a>
+      <a class="tool" href="#how"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 2h6v2h4v18H5V4h4V2Zm0 4H7v14h10V6h-2v2H9V6Zm1.5 9.6-2.1-2.1 1.4-1.4.7.7 3.5-3.5 1.4 1.4-4.9 4.9Z"/></svg></span><h3><span class="L-ne">निवेदन चेकलिस्ट</span><span class="L-en">How to apply</span></h3><p><span class="L-ne">जम्मा गर्नुपर्ने कागजात र चरणहरू, हरेक सूचनामा चेकलिस्टसहित।</span><span class="L-en">Papers to collect and steps to follow, with a checklist on every notice.</span></p><span class="go"><span class="L-ne">सिक्नुहोस्</span><span class="L-en">Learn →</span></span></a>
+      <a class="tool" href="#" data-kind="loan"><span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 2 7v2h20V7L12 2ZM4 11v7H3v3h18v-3h-1v-7h-3v7h-2v-7h-2v7h-2v-7H8v7H6v-7H4Z"/></svg></span><h3><span class="L-ne">ऋण र बीमा अनुदान</span><span class="L-en">Loan and insurance help</span></h3><p><span class="L-ne">कृषि कर्जामा ब्याज अनुदान र बाली तथा पशु बीमामा प्रिमियम अनुदान।</span><span class="L-en">Interest subsidy on farm loans and premium subsidy on crop and livestock insurance.</span></p><span class="go"><span class="L-ne">हेर्नुहोस्</span><span class="L-en">View →</span></span></a>
     </div>
   </section>
 
   <section class="blk" id="finder">
     <span class="eyebrow"></span>
-    <h2 class="big">आफ्नो क्षेत्रको अनुदान खोज्नुहोस् · Find subsidies in your area</h2>
-    <p class="sub">Notices from federal, province and district offices, sorted by the nearest deadline.</p>
+    <h2 class="big"><span class="L-ne">आफ्नो क्षेत्रको अनुदान खोज्नुहोस्</span><span class="L-en">Find subsidies in your area</span></h2>
+    <p class="sub"><span class="L-ne">संघ, प्रदेश र जिल्ला कार्यालयका सूचना, नजिकको अन्तिम मिति पहिले।</span><span class="L-en">Notices from federal, province and district offices, sorted by the nearest deadline.</span></p>
     <div class="finder">
       <div class="form">
-        <p class="step"><b>१</b>प्रदेश छान्नुहोस् · Pick your province</p>
+        <p class="step"><b>१</b><span class="L-ne">प्रदेश छान्नुहोस्</span><span class="L-en">Pick your province</span></p>
         <div class="chips" id="provs"></div>
         <div class="row">
           <div class="grow">
-            <label class="step" for="dist"><b>२</b>जिल्ला छान्नुहोस् · Pick your district</label>
-            <select id="dist" disabled><option value="">पहिले प्रदेश छान्नुहोस् · Pick a province first</option></select>
+            <label class="step" for="dist"><b>२</b><span class="L-ne">जिल्ला छान्नुहोस्</span><span class="L-en">Pick your district</span></label>
+            <select id="dist" disabled><option value=""></option></select>
           </div>
           <div class="toggle" role="group" aria-label="Show">
-            <button id="showOpen" aria-pressed="true">खुला मात्र · Open now</button>
-            <button id="showAll" aria-pressed="false">सबै · All this year</button>
+            <button id="showOpen" aria-pressed="true"><span class="L-ne">खुला मात्र</span><span class="L-en">Open now</span></button>
+            <button id="showAll" aria-pressed="false"><span class="L-ne">यो वर्षका सबै</span><span class="L-en">All this year</span></button>
           </div>
         </div>
-        <p class="step"><b>३</b>तपाईं को हो? · Who are you?</p>
+        <p class="step"><b>३</b><span class="L-ne">तपाईं को हो?</span><span class="L-en">Who are you?</span></p>
         <div class="chips" id="types"></div>
-        <p class="safe"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg><span>कृषि खबर नेपालले अनुदानका लागि कुनै पैसा लिँदैन। निवेदन सरकारी कार्यालयमा मात्र दिनुहोस्। · We never take money for grants. Apply only at the official office.</span></p>
+        <p class="safe"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg><span><span class="L-ne">कृषि खबर नेपालले अनुदानका लागि कुनै पैसा लिँदैन। निवेदन सरकारी कार्यालयमा मात्र दिनुहोस्।</span><span class="L-en">We never take money for grants. Apply only at the official office.</span></span></p>
       </div>
       <figure>
         <img src="lake-fish-cages-own.jpg" alt="Fish farming cages on a lake below forested hills near Pokhara" loading="lazy">
-        <figcaption>Fish cages on a lake near Pokhara. Photo: Abdhesh Kushwaha</figcaption>
+        <figcaption><span class="L-ne">पोखरा नजिकको तालमा माछाका खोर। तस्बिर:</span><span class="L-en">Fish cages on a lake near Pokhara. Photo:</span> Abdhesh Kushwaha</figcaption>
       </figure>
     </div>
-    <div id="out"><p class="sub">सूचना लोड हुँदै · Loading notices…</p></div>
+    <div id="out"><p class="sub"><span class="L-ne">सूचना लोड हुँदै</span><span class="L-en">Loading notices…</span></p></div>
   </section>
 
   <section class="blk" id="prices">
     <span class="eyebrow"></span>
-    <h2 class="big">कालीमाटी बजार भाउ · Kalimati market prices</h2>
-    <p class="sub">काठमाडौंको कालीमाटी बजारको थोक भाउ · Wholesale rates at Kalimati market, Kathmandu, per kg unless shown. Shop prices are higher.</p>
-    <div class="ptools"><span class="pdate" id="pdate">भाउ लोड हुँदै · Loading prices…</span><a href="https://kalimatimarket.gov.np/price" target="_blank" rel="noopener">पूरा सूची कालीमाटीमा · Full list on Kalimati's site →</a></div>
-    <div class="pbox"><div class="chips" id="ptabs" role="group" aria-label="Price group"></div><div class="pwrap"><table class="ptable"><thead><tr><th>उपज · Item</th><th>न्यूनतम · Min</th><th>अधिकतम · Max</th><th>औसत · Average</th></tr></thead><tbody id="pbody"></tbody></table></div><button type="button" class="pmore" id="pmore" hidden></button></div>
-    <p class="pnote">स्रोत · Source: kalimatimarket.gov.np. Item names in Nepali are as Kalimati lists them. This is a short list of common items; Kalimati lists over 100.</p>
+    <h2 class="big"><span class="L-ne">कालीमाटी बजार भाउ</span><span class="L-en">Kalimati market prices</span></h2>
+    <p class="sub"><span class="L-ne">काठमाडौंको कालीमाटी बजारको थोक भाउ, अर्को एकाइ नलेखिएमा प्रति के.जी.। पसलमा भाउ यो भन्दा बढी हुन्छ।</span><span class="L-en">Wholesale rates at Kalimati market, Kathmandu, per kg unless shown. Shop prices are higher.</span></p>
+    <div class="ptools"><span class="pdate" id="pdate"><span class="L-ne">भाउ लोड हुँदै</span><span class="L-en">Loading prices…</span></span><a href="https://kalimatimarket.gov.np/price" target="_blank" rel="noopener"><span class="L-ne">पूरा सूची कालीमाटीमा</span><span class="L-en">Full list on Kalimati's site →</span></a></div>
+    <div class="pbox"><div class="chips" id="ptabs" role="group" aria-label="Price group"></div><div class="pwrap"><table class="ptable"><thead><tr><th><span class="L-ne">उपज</span><span class="L-en">Item</span></th><th><span class="L-ne">न्यूनतम</span><span class="L-en">Min</span></th><th><span class="L-ne">अधिकतम</span><span class="L-en">Max</span></th><th><span class="L-ne">औसत</span><span class="L-en">Average</span></th></tr></thead><tbody id="pbody"></tbody></table></div><button type="button" class="pmore" id="pmore" hidden></button></div>
+    <p class="pnote"><span class="L-ne">स्रोत: kalimatimarket.gov.np। उपजका नेपाली नाम कालीमाटीले लेखेजस्तै छन्। यो धेरै बिक्ने उपजको छोटो सूची हो; कालीमाटीमा १०० भन्दा बढी उपजको भाउ हुन्छ।</span><span class="L-en">Source: kalimatimarket.gov.np. Item names in Nepali are as Kalimati lists them. This is a short list of common items; Kalimati lists over 100.</span></p>
   </section>
 
   <section class="blk" id="how">
     <span class="eyebrow"></span>
-    <h2 class="big">निवेदन कसरी दिने · How to apply</h2>
-    <p class="sub">तीन चरणमा आफ्नो अनुदान पत्ता लगाउनुहोस् · Find and apply for your subsidy in three steps.</p>
+    <h2 class="big"><span class="L-ne">निवेदन कसरी दिने</span><span class="L-en">How to apply</span></h2>
+    <p class="sub"><span class="L-ne">तीन चरणमा आफ्नो अनुदान पत्ता लगाउनुहोस्</span><span class="L-en">Find and apply for your subsidy in three steps.</span></p>
     <div class="how">
-      <div><b>१</b><h3>क्षेत्र छान्नुहोस् · Pick your area</h3><p>Choose your province and district, and what kind of farmer you are.</p></div>
-      <div><b>२</b><h3>खुला सूचना हेर्नुहोस् · See what's open</h3><p>Check the amount, who can apply and the last date. Open the original notice to confirm.</p></div>
-      <div><b>३</b><h3>कार्यालयमा निवेदन दिनुहोस् · Apply at the office</h3><p>Collect the papers on the checklist and apply at the government office before the last date. Keep your receipt.</p></div>
+      <div><b>१</b><h3><span class="L-ne">क्षेत्र छान्नुहोस्</span><span class="L-en">Pick your area</span></h3><p><span class="L-ne">आफ्नो प्रदेश, जिल्ला र आफू कस्तो किसान हो छान्नुहोस्।</span><span class="L-en">Choose your province and district, and what kind of farmer you are.</span></p></div>
+      <div><b>२</b><h3><span class="L-ne">खुला सूचना हेर्नुहोस्</span><span class="L-en">See what's open</span></h3><p><span class="L-ne">रकम, कसले निवेदन दिन मिल्छ र अन्तिम मिति हेर्नुहोस्। पक्का गर्न मूल सूचना खोल्नुहोस्।</span><span class="L-en">Check the amount, who can apply and the last date. Open the original notice to confirm.</span></p></div>
+      <div><b>३</b><h3><span class="L-ne">कार्यालयमा निवेदन दिनुहोस्</span><span class="L-en">Apply at the office</span></h3><p><span class="L-ne">चेकलिस्टका कागजात जम्मा गरी अन्तिम मितिभित्र सरकारी कार्यालयमा निवेदन दिनुहोस्। दर्ता रसिद राख्नुहोस्।</span><span class="L-en">Collect the papers on the checklist and apply at the government office before the last date. Keep your receipt.</span></p></div>
     </div>
     <div class="how2">
       <div>
-        <h3>प्रायः माग गरिने कागजात · Papers often asked for</h3>
-        <p class="lede">Citizenship copy, land papers, registration and a ward recommendation are the most common.</p>
-        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <h3><span class="L-ne">प्रायः माग गरिने कागजात</span><span class="L-en">Papers often asked for</span></h3>
+        <p class="lede"><span class="L-ne">नागरिकताको प्रतिलिपि, जग्गाको कागज, दर्ता र वडाको सिफारिस सबैभन्दा धेरै माग गरिन्छ।</span><span class="L-en">Citizenship copy, land papers, registration and a ward recommendation are the most common.</span></p>
+        <details><summary><span class="rm-open"><span class="L-ne">पूरा हेर्नुहोस्</span><span class="L-en">Read more</span></span><span class="rm-close"><span class="L-ne">कम देखाउनुहोस्</span><span class="L-en">Show less</span></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
         <ul>
-          <li>नागरिकताको प्रतिलिपि<small>Citizenship certificate copy</small></li>
-          <li>जग्गाधनी प्रमाणपुर्जा वा जग्गा भाडा सम्झौता<small>Land ownership certificate (lalpurja) or land lease agreement</small></li>
-          <li>फर्म, समूह वा सहकारी दर्ता र नवीकरण<small>Farm, group or co-op registration, renewed this year</small></li>
-          <li>प्यान र कर चुक्ता प्रमाणपत्र<small>PAN and tax clearance, when the notice asks</small></li>
-          <li>वडा कार्यालयको सिफारिस<small>Recommendation from your ward office</small></li>
-          <li>प्रस्ताव वा व्यवसाय योजना<small>Proposal or business plan, for proposal calls</small></li>
-          <li>आफ्नो लागत हिस्सा तिर्ने प्रतिबद्धता<small>A signed promise to pay your share of the cost</small></li>
+          <li><span class="L-ne">नागरिकताको प्रतिलिपि</span><span class="L-en">Citizenship certificate copy</span></li>
+          <li><span class="L-ne">जग्गाधनी प्रमाणपुर्जा वा जग्गा भाडा सम्झौता</span><span class="L-en">Land ownership certificate (lalpurja) or land lease agreement</span></li>
+          <li><span class="L-ne">फर्म, समूह वा सहकारी दर्ता र नवीकरण</span><span class="L-en">Farm, group or co-op registration, renewed this year</span></li>
+          <li><span class="L-ne">प्यान र कर चुक्ता प्रमाणपत्र</span><span class="L-en">PAN and tax clearance, when the notice asks</span></li>
+          <li><span class="L-ne">वडा कार्यालयको सिफारिस</span><span class="L-en">Recommendation from your ward office</span></li>
+          <li><span class="L-ne">प्रस्ताव वा व्यवसाय योजना</span><span class="L-en">Proposal or business plan, for proposal calls</span></li>
+          <li><span class="L-ne">आफ्नो लागत हिस्सा तिर्ने प्रतिबद्धता</span><span class="L-en">A signed promise to pay your share of the cost</span></li>
         </ul>
-        <p class="pnote">Every notice has its own list. The checklist under each notice shows it, so follow that first.</p></details>
+        <p class="pnote"><span class="L-ne">हरेक सूचनाको आफ्नै सूची हुन्छ। हरेक सूचनामुनिको चेकलिस्टमा त्यो देखिन्छ, त्यसैलाई पहिले मान्नुहोस्।</span><span class="L-en">Every notice has its own list. The checklist under each notice shows it, so follow that first.</span></p></details>
       </div>
       <div>
-        <h3>कुन कार्यालयमा जाने · Which office to go to</h3>
-        <p class="lede">Crops go to the district agriculture office, livestock and fish to the livestock service centre.</p>
-        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <h3><span class="L-ne">कुन कार्यालयमा जाने</span><span class="L-en">Which office to go to</span></h3>
+        <p class="lede"><span class="L-ne">बालीका लागि जिल्लाको कृषि कार्यालय, पशुपन्छी र माछाका लागि पशु सेवा केन्द्रमा जानुहोस्।</span><span class="L-en">Crops go to the district agriculture office, livestock and fish to the livestock service centre.</span></p>
+        <details><summary><span class="rm-open"><span class="L-ne">पूरा हेर्नुहोस्</span><span class="L-en">Read more</span></span><span class="rm-close"><span class="L-ne">कम देखाउनुहोस्</span><span class="L-en">Show less</span></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
         <ul>
-          <li>Crops, fruit, vegetables and machines<small>Usually your district agriculture office. In some provinces it is called the Agriculture Knowledge Centre.</small></li>
-          <li>Livestock, poultry and fish<small>Usually the veterinary hospital and livestock service centre for your district.</small></li>
-          <li>Small local grants<small>The agriculture or livestock branch of your municipality or rural municipality.</small></li>
-          <li>Bigger projects and zones<small>The province directorate or ministry, or the National Agriculture Modernization Programme unit for your area.</small></li>
+          <li><span class="L-ne">बाली, फलफूल, तरकारी र मेसिन<small>प्रायः जिल्लाको कृषि विकास कार्यालय। कुनै प्रदेशमा यसलाई कृषि ज्ञान केन्द्र भनिन्छ।</small></span><span class="L-en">Crops, fruit, vegetables and machines<small>Usually your district agriculture office. In some provinces it is called the Agriculture Knowledge Centre.</small></span></li>
+          <li><span class="L-ne">पशुपन्छी, कुखुरा र माछा<small>प्रायः जिल्लाको पशु अस्पताल तथा पशु सेवा केन्द्र।</small></span><span class="L-en">Livestock, poultry and fish<small>Usually the veterinary hospital and livestock service centre for your district.</small></span></li>
+          <li><span class="L-ne">स-साना स्थानीय अनुदान<small>आफ्नो नगरपालिका वा गाउँपालिकाको कृषि वा पशु सेवा शाखा।</small></span><span class="L-en">Small local grants<small>The agriculture or livestock branch of your municipality or rural municipality.</small></span></li>
+          <li><span class="L-ne">ठूला परियोजना र पकेट/जोन<small>प्रदेशको कृषि निर्देशनालय वा मन्त्रालय, वा आफ्नो क्षेत्रको राष्ट्रिय कृषि आधुनिकीकरण कार्यक्रमको इकाई।</small></span><span class="L-en">Bigger projects and zones<small>The province directorate or ministry, or the National Agriculture Modernization Programme unit for your area.</small></span></li>
         </ul>
-        <p class="pnote">The notice always names the office. Apply only there.</p></details>
+        <p class="pnote"><span class="L-ne">सूचनामा कार्यालयको नाम सधैं लेखिएको हुन्छ। त्यहीँ मात्र निवेदन दिनुहोस्।</span><span class="L-en">The notice always names the office. Apply only there.</span></p></details>
       </div>
       <div class="warn">
-        <h3>निवेदन किन अस्वीकृत हुन्छ · Common reasons applications are turned down</h3>
-        <p class="lede">Late forms, missing papers and land not in your name are the usual reasons.</p>
-        <details><summary><span class="rm-open">पूरा हेर्नुहोस् · Read more</span><span class="rm-close">कम देखाउनुहोस् · Show less</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
+        <h3><span class="L-ne">निवेदन किन अस्वीकृत हुन्छ</span><span class="L-en">Common reasons applications are turned down</span></h3>
+        <p class="lede"><span class="L-ne">ढिलो बुझाएको, कागजात नपुगेको र जग्गा आफ्नो नाममा नभएको नै प्रायः कारण हुन्।</span><span class="L-en">Late forms, missing papers and land not in your name are the usual reasons.</span></p>
+        <details><summary><span class="rm-open"><span class="L-ne">पूरा हेर्नुहोस्</span><span class="L-en">Read more</span></span><span class="rm-close"><span class="L-ne">कम देखाउनुहोस्</span><span class="L-en">Show less</span></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m7 10 5 5 5-5H7Z"/></svg></summary>
         <ul>
-          <li>अन्तिम मितिपछि बुझाएको<small>Handed in after the last date</small></li>
-          <li>कागजात नपुगेको वा म्याद सकिएको<small>A paper is missing, unsigned or out of date, like a registration not renewed</small></li>
-          <li>जग्गा निवेदकको नाममा नभएको<small>The land is not in the applicant's name, or the lease is too short</small></li>
-          <li>तोकिएको भन्दा कम क्षेत्रफल<small>The farm is smaller than the minimum in the notice</small></li>
-          <li>पहिले नै उही अनुदान पाएको<small>The same grant was received before, and the notice says once only</small></li>
-          <li>गलत कार्यालय वा कार्यक्रममा निवेदन<small>Applied to the wrong office or the wrong programme</small></li>
-          <li>प्रस्ताव अधुरो<small>The proposal has no clear costs, or no plan for your share</small></li>
+          <li><span class="L-ne">अन्तिम मितिपछि बुझाएको</span><span class="L-en">Handed in after the last date</span></li>
+          <li><span class="L-ne">कागजात नपुगेको वा म्याद सकिएको</span><span class="L-en">A paper is missing, unsigned or out of date, like a registration not renewed</span></li>
+          <li><span class="L-ne">जग्गा निवेदकको नाममा नभएको</span><span class="L-en">The land is not in the applicant's name, or the lease is too short</span></li>
+          <li><span class="L-ne">तोकिएको भन्दा कम क्षेत्रफल</span><span class="L-en">The farm is smaller than the minimum in the notice</span></li>
+          <li><span class="L-ne">पहिले नै उही अनुदान पाएको</span><span class="L-en">The same grant was received before, and the notice says once only</span></li>
+          <li><span class="L-ne">गलत कार्यालय वा कार्यक्रममा निवेदन</span><span class="L-en">Applied to the wrong office or the wrong programme</span></li>
+          <li><span class="L-ne">प्रस्ताव अधुरो</span><span class="L-en">The proposal has no clear costs, or no plan for your share</span></li>
         </ul>
-        <p class="pnote">This is general advice. Your notice's own rules always come first.</p></details>
+        <p class="pnote"><span class="L-ne">यो सामान्य सल्लाह हो। तपाईंको सूचनाका आफ्नै नियम सधैं पहिले लागू हुन्छन्।</span><span class="L-en">This is general advice. Your notice's own rules always come first.</span></p></details>
       </div>
     </div>
   </section>
 
+  <section class="blk" id="opps">
+    <span class="eyebrow"></span>
+    <h2 class="big"><span class="L-ne">कृषिमा जागिर र अवसर</span><span class="L-en">Jobs and opportunities in agriculture</span></h2>
+    <p class="sub"><span class="L-ne">अहिले खुला रहेका कृषि सम्बन्धी जागिर, इन्टर्नसिप र छात्रवृत्ति। हरेक सूचना आधिकारिक स्रोतमै जाँचिएको छ।</span><span class="L-en">Agriculture jobs, internships and scholarships that are open now. Every item is checked on its official source.</span></p>
+    <div class="chips" id="otabs" role="group" aria-label="अवसरको किसिम · Kind of opportunity"></div>
+    <div class="grid" id="obody"><p class="sub"><span class="L-ne">लोड हुँदै</span><span class="L-en">Loading…</span></p></div>
+    <p class="pnote"><span class="L-ne">हामी आधिकारिक सूचनामा मिति र विवरण भेटेपछि मात्र यहाँ राख्छौं। निवेदन दिनुअघि सधैं मूल सूचना पढ्नुहोस्।</span><span class="L-en">We add an item only after we find its date and details on the official notice. Always read the original notice before you apply.</span></p>
+  </section>
+
   <section class="blk" id="about">
     <span class="eyebrow"></span>
-    <h2 class="big">बारे · About Krishi Khabar Nepal</h2>
+    <h2 class="big"><span class="L-ne">कृषि खबर नेपालको बारेमा</span><span class="L-en">About Krishi Khabar Nepal</span></h2>
     <div class="aboutwrap">
     <div class="about">
       <img class="avatar" src="abdhesh-kushwaha.jpg" alt="Abdhesh Kushwaha" width="96" height="96" loading="lazy">
       <div>
-        <p>कृषि खबर नेपाल एक नि:शुल्क र स्वतन्त्र परियोजना हो। संघ, प्रदेश र जिल्लाका कृषि अनुदान सूचनाहरू एकै ठाउँमा राखिन्छ, ताकि कुनै किसानले अन्तिम मिति नछुटाऊन्।</p>
-        <p>Krishi Khabar Nepal is a free, independent project by <strong>Abdhesh Kushwaha</strong>, an agriculture graduate from Nepal. It brings federal, provincial and district subsidy notices into one place, so no farmer misses a deadline. It is not a government office and never asks for money.</p>
-        <a class="btn" href="https://www.linkedin.com/in/abdheshsingh-agri/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg>LinkedIn मा जोडिनुहोस् · Connect on LinkedIn</a>
+        <p class="L-ne">कृषि खबर नेपाल एक नि:शुल्क र स्वतन्त्र परियोजना हो। संघ, प्रदेश र जिल्लाका कृषि अनुदान सूचनाहरू एकै ठाउँमा राखिन्छ, ताकि कुनै किसानले अन्तिम मिति नछुटाऊन्। यो <strong>Abdhesh Kushwaha</strong> ले बनाएको हो, जो नेपालका कृषि स्नातक हुन्। यो सरकारी कार्यालय होइन र कहिल्यै पैसा माग्दैन।</p>
+        <p class="L-en">Krishi Khabar Nepal is a free, independent project by <strong>Abdhesh Kushwaha</strong>, an agriculture graduate from Nepal. It brings federal, provincial and district subsidy notices into one place, so no farmer misses a deadline. It is not a government office and never asks for money.</p>
+        <a class="btn" href="https://www.linkedin.com/in/abdheshsingh-agri/" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5Z"/></svg><span class="L-ne">LinkedIn मा जोडिनुहोस्</span><span class="L-en">Connect on LinkedIn</span></a>
       </div>
     </div>
     <figure class="field">
@@ -464,20 +492,20 @@ footer p{margin:0 0 8px}
 <footer><div class="wrap">
   <div class="fcols">
     <div>
-      <h3>कृषि खबर नेपाल · Krishi Khabar Nepal</h3>
-      <p>Open farm subsidy and grant notices from across Nepal, in one place. Data last checked <span id="checked"></span>.</p>
-      <p>Always read the original notice before you apply. This is an independent, free service, not a government office.</p>
+      <h3><span class="L-ne">कृषि खबर नेपाल</span><span class="L-en">Krishi Khabar Nepal</span></h3>
+      <p><span class="L-ne">देशभरका खुला कृषि अनुदान सूचना, एकै ठाउँमा। अन्तिम जाँच:</span><span class="L-en">Open farm subsidy and grant notices from across Nepal, in one place. Data last checked</span> <span id="checked"></span>.</p>
+      <p><span class="L-ne">निवेदन दिनुअघि सधैं मूल सूचना पढ्नुहोस्। यो स्वतन्त्र र नि:शुल्क सेवा हो, सरकारी कार्यालय होइन।</span><span class="L-en">Always read the original notice before you apply. This is an independent, free service, not a government office.</span></p>
     </div>
     <div>
-      <h3>पृष्ठहरू · Pages</h3>
-      <ul><li><a href="#finder">अनुदान खोज · Find subsidies</a></li><li><a href="#dates">महत्वपूर्ण मिति · Important dates</a></li><li><a href="#prices">बजार भाउ · Market prices</a></li><li><a href="#how">निवेदन कसरी · How to apply</a></li><li><a href="#about">बारे · About</a></li></ul>
+      <h3><span class="L-ne">पृष्ठहरू</span><span class="L-en">Pages</span></h3>
+      <ul><li><a href="#finder"><span class="L-ne">अनुदान खोज</span><span class="L-en">Find subsidies</span></a></li><li><a href="#dates"><span class="L-ne">महत्वपूर्ण मिति</span><span class="L-en">Important dates</span></a></li><li><a href="#prices"><span class="L-ne">बजार भाउ</span><span class="L-en">Market prices</span></a></li><li><a href="#how"><span class="L-ne">निवेदन कसरी</span><span class="L-en">How to apply</span></a></li><li><a href="#opps"><span class="L-ne">जागिर र अवसर</span><span class="L-en">Jobs and opportunities</span></a></li><li><a href="#about"><span class="L-ne">बारे</span><span class="L-en">About</span></a></li></ul>
     </div>
     <div>
-      <h3>स्रोतहरू · Sources</h3>
-      <ul><li>कृषि, वन तथा पर्यावरण मन्त्रालय · Ministry of Agriculture, Forest and Environment</li><li>प्रदेशका कृषि मन्त्रालय र निर्देशनालय · Provincial agriculture ministries and directorates</li><li>जिल्लाका कृषि र पशु सेवा कार्यालय · District agriculture and livestock offices</li><li>नेपाल राष्ट्र बैंक · Nepal Rastra Bank</li></ul>
+      <h3><span class="L-ne">स्रोतहरू</span><span class="L-en">Sources</span></h3>
+      <ul><li><span class="L-ne">कृषि, वन तथा पर्यावरण मन्त्रालय</span><span class="L-en">Ministry of Agriculture, Forest and Environment</span></li><li><span class="L-ne">प्रदेशका कृषि मन्त्रालय र निर्देशनालय</span><span class="L-en">Provincial agriculture ministries and directorates</span></li><li><span class="L-ne">जिल्लाका कृषि र पशु सेवा कार्यालय</span><span class="L-en">District agriculture and livestock offices</span></li><li><span class="L-ne">नेपाल राष्ट्र बैंक</span><span class="L-en">Nepal Rastra Bank</span></li></ul>
     </div>
   </div>
-  <div class="fbar"><span>© २०८३ Krishi Khabar Nepal · Made by Abdhesh Kushwaha</span><span>All photos by Abdhesh Kushwaha</span></div>
+  <div class="fbar"><span><span class="L-ne">© २०८३ कृषि खबर नेपाल · निर्माता: Abdhesh Kushwaha</span><span class="L-en">© 2026 Krishi Khabar Nepal · Made by Abdhesh Kushwaha</span></span><span><span class="L-ne">सबै तस्बिर: Abdhesh Kushwaha</span><span class="L-en">All photos by Abdhesh Kushwaha</span></span></div>
 </div></footer>
 
 <script>
@@ -492,14 +520,20 @@ const PROV=[
 ["Sudurpashchim","सुदूरपश्चिम",[["Achham","अछाम"],["Baitadi","बैतडी"],["Bajhang","बझाङ"],["Bajura","बाजुरा"],["Dadeldhura","डडेल्धुरा"],["Darchula","दार्चुला"],["Doti","डोटी"],["Kailali","कैलाली"],["Kanchanpur","कञ्चनपुर"]]]
 ];
 const NEP=Object.fromEntries(PROV.flatMap(p=>[[p[0],p[1]],...p[2]]));
-const ST={open:["खुला · Open","open"],closed:["बन्द · Closed","closed"],ongoing:["चालु · Ongoing","later"],announced:["घोषणा मात्र · Announced",""],check:["विवरण जाँच्दै · Details being checked",""]};
 const $=id=>document.getElementById(id);
+let LANG=window.KC_LANG||"ne";
+const T=(ne,en)=>LANG=="ne"?ne:en;
+const F=(r,k,kn)=>LANG=="ne"&&r[kn]?r[kn]:r[k];
+const DLN={"Ongoing":"चालु","Set by each province":"प्रदेश अनुसार फरक","30 days from notice":"सूचना निस्केको ३० दिनभित्र","Watch for procedure":"कार्यविधि आउन बाँकी","None (standing rule)":"छैन (स्थायी नियम)","Closed":"बन्द","Monthly":"मासिक","Watch for call":"सूचना आउन बाँकी","Not shown on list":"सूचीमा देखिँदैन"};
+const DL=x=>LANG=="ne"&&DLN[x]?DLN[x]:x;
+const ST={open:["खुला","Open","open"],closed:["बन्द","Closed","closed"],ongoing:["चालु","Ongoing","later"],announced:["घोषणा मात्र","Announced",""],check:["विवरण जाँच्दै","Details being checked",""]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?u:"";
-const ND="०१२३४५६७८९",nd=s=>String(s).replace(/\d/g,d=>ND[d]);
+const ND="०१२३४५६७८९",nd=s=>LANG=="ne"?String(s).replace(/\d/g,d=>ND[d]):String(s);
 const MON=[["बैशाख","Baishakh"],["जेठ","Jestha"],["असार","Ashar"],["साउन","Shrawan"],["भदौ","Bhadra"],["असोज","Asoj"],["कात्तिक","Kartik"],["मंसिर","Mangsir"],["पुस","Poush"],["माघ","Magh"],["फागुन","Falgun"],["चैत","Chaitra"]];
 const bsParts=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");if(!m)return null;const M=MON[+m[2]-1];return M?{y:m[1],m:M,d:+m[3]}:null};
-const bsDate=(s,short)=>{const p=bsParts(s);if(!p)return null;return short?`${p.m[0]} ${nd(p.d)} · ${p.m[1]} ${p.d}`:`${p.m[0]} ${nd(p.d)}, ${nd(p.y)} · ${p.m[1]} ${p.d}, ${p.y}`};
+const bsDate=(s,short)=>{const p=bsParts(s);if(!p)return null;return LANG=="ne"?(short?`${p.m[0]} ${nd(p.d)}`:`${p.m[0]} ${nd(p.d)}, ${nd(p.y)}`):(short?`${p.m[1]} ${p.d}`:`${p.m[1]} ${p.d}, ${p.y} BS`)};
+const nm=x=>LANG=="ne"?(NEP[x]||x):x;
 const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
 const parseAD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(+m[1],m[2]-1,+m[3]):null};
 const isInfo=r=>/report|procedure|concept/i.test(r.kind);
@@ -523,50 +557,50 @@ const I={
 function srcLine(r){
   const u=safeUrl(r.link);let host="";
   try{host=u?new URL(u).hostname.replace(/^www\./,""):""}catch(e){}
-  const from=(host&&/\.gov\.np$|nrb\.org\.np$/.test(host))?host:(r.source||host);
+  const from=(host&&/\.gov\.np$|nrb\.org\.np$/.test(host))?host:(F(r,"source","source_ne")||host);
   const p=bsParts(r.checked_bs);
-  const when=p?`जाँचिएको · Checked ${p.m[0]} ${nd(p.d)} · ${p.m[1]} ${p.d}`:"";
+  const when=p?T(`जाँचिएको ${p.m[0]} ${nd(p.d)}`,`Checked ${p.m[1]} ${p.d}`):"";
   if(!from&&!when)return "";
-  return `<p class="srcline">${I.ok}<span>${from?`स्रोत · Source: ${esc(from)}`:""}${from&&when?" · ":""}${when}</span></p>`;
+  return `<p class="srcline">${I.ok}<span>${from?`${T("स्रोत","Source")}: ${esc(from)}`:""}${from&&when?" · ":""}${when}</span></p>`;
 }
 function card(r){
   const st=ST[r._s]||ST.check;
   const soon=r._s=="open"&&r._days!=null&&r._days<=7;
-  let tags=`<span class="tag ${st[1]}">${st[0]}</span>`;
-  if(r._s=="open"&&r._days!=null)tags+=`<span class="tag ${soon?"soon":"later"}">${r._days==0?"आज अन्तिम दिन · Last day today":`${nd(r._days)} दिन बाँकी · ${r._days} ${r._days==1?"day":"days"} left`}</span>`;
-  tags+=r.confirmed=="yes"?`<span class="tag ok">${I.ok}सरकारी सूचना · Official notice</span>`:`<span class="tag warn">पुष्टि हुन बाँकी · To be confirmed</span>`;
-  const amt=noAmt(r.support)?`<div class="amt none"><small>कति पाइन्छ · How much</small><strong>रकम मूल सूचनामा हेर्नुहोस् · See the original notice</strong></div>`:`<div class="amt"><small>कति पाइन्छ · How much</small><strong>${esc(r.support)}</strong></div>`;
+  let tags=`<span class="tag ${st[2]}">${T(st[0],st[1])}</span>`;
+  if(r._s=="open"&&r._days!=null)tags+=`<span class="tag ${soon?"soon":"later"}">${r._days==0?T("आज अन्तिम दिन","Last day today"):T(`${nd(r._days)} दिन बाँकी`,`${r._days} ${r._days==1?"day":"days"} left`)}</span>`;
+  tags+=r.confirmed=="yes"?`<span class="tag ok">${I.ok}${T("सरकारी सूचना","Official notice")}</span>`:`<span class="tag warn">${T("पुष्टि हुन बाँकी","To be confirmed")}</span>`;
+  const amt=noAmt(r.support)?`<div class="amt none"><small>${T("कति पाइन्छ","How much")}</small><strong>${T("रकम मूल सूचनामा हेर्नुहोस्","See the original notice")}</strong></div>`:`<div class="amt"><small>${T("कति पाइन्छ","How much")}</small><strong>${esc(F(r,"support","support_ne"))}</strong></div>`;
   const date=bsDate(r.deadline_bs);
-  const f=[[I.who+"कसले · Who",r.who_can_apply,""],[I.cal+"अन्तिम मिति · Last date",date||r.deadline_bs,date?"date":""],[I.off+"कार्यालय · Office",r.office,""]].filter(x=>x[1]&&!/^(check (pdf|notice)|not stated on list page|not stated|not shown)$/i.test(x[1])&&x[1]!="-");
+  const f=[[I.who+T("कसले","Who"),F(r,"who_can_apply","who_ne"),""],[I.cal+T("अन्तिम मिति","Last date"),date||DL(r.deadline_bs),date?"date":""],[I.off+T("कार्यालय","Office"),F(r,"office","office_ne"),""]].filter(x=>x[1]&&!/^(check (pdf|notice)|not stated on list page|not stated|not shown)$/i.test(x[1])&&x[1]!="-");
   const url=safeUrl(r.link);
-  return `<article id="n-${esc(r.id)}" class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(r.title_ne||r.title_en)}</h3>${r.title_ne?`<p class="en">${esc(r.title_en)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(r.notes)}</span></p>`:""}${srcLine(r)}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${/\.gov\.np\/|nrb\.org\.np\//.test(url)?"मूल सूचना हेर्नुहोस् · Original notice":"स्रोत हेर्नुहोस् · View source"} ${I.ext}</a>`:`<p class="offline">मूल सूचना अनलाइन छैन · Original not online yet</p>`}${checklist(r)}</div></article>`;
+  return `<article id="n-${esc(r.id)}" class="card ${r._s=="closed"?"c-closed":soon?"c-soon":""}"><div class="tags">${tags}</div><div><h3>${esc(LANG=="ne"?(r.title_ne||r.title_en):(r.title_en||r.title_ne))}</h3>${LANG=="en"&&r.title_ne&&r.title_en?`<p class="en" lang="ne">${esc(r.title_ne)}</p>`:""}</div>${amt}<dl>${f.map(x=>`<dt>${x[0]}</dt><dd class="${x[2]}">${esc(x[1])}</dd>`).join("")}</dl>${r.notes?`<p class="note">${I.info}<span>${esc(F(r,"notes","notes_ne"))}</span></p>`:""}${srcLine(r)}<div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">${/\.gov\.np\/|nrb\.org\.np\//.test(url)?T("मूल सूचना हेर्नुहोस्","Original notice"):T("स्रोत हेर्नुहोस्","View source")} ${I.ext}</a>`:`<p class="offline">${T("मूल सूचना अनलाइन छैन","Original not online yet")}</p>`}${checklist(r)}</div></article>`;
 }
 const STEPS=["मूल सूचना पढेर आफू योग्य छु कि छैन हेर्नुहोस् · Read the original notice and check you qualify","तल लेखिएका कागजात जम्मा गर्नुहोस् · Collect the papers","सूचनाले मागेमा वडा वा पालिकाको सिफारिस लिनुहोस् · Get a ward or palika recommendation if the notice asks","अन्तिम मितिभित्र कार्यालयमा बुझाउनुहोस् र दर्ता रसिद लिनुहोस् · Submit at the office before the last date and keep the receipt"];
-const SCAM=`<p class="scam">⚠ <span>सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। · No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.</span></p>`;
+const SCAM=()=>`<p class="scam">⚠ <span>${T("सरकारले अनुदान स्वीकृत गर्न कसैलाई पैसा तिर्न लगाउँदैन। सूचनामा लेखिएको आफ्नो हिस्सा मात्र तिर्नुहोस्।","No one should take money to “approve” a subsidy. Pay only your own cost share, as the notice says.")}</span></p>`;
 function checklist(r){
   if(r._s=="closed"||!/call|award|application|demand/i.test(r.kind))return "";
-  const P=(r.papers||"").split("|").filter(Boolean),S=(r.steps||"").split("|").filter(Boolean);
+  const P=(F(r,"papers","papers_ne")||"").split("|").filter(Boolean),S=(F(r,"steps","steps_ne")||"").split("|").filter(Boolean);
   const li=a=>a.map(x=>`<li>${esc(x.charAt(0).toUpperCase()+x.slice(1))}</li>`).join("");
-  return `<details class="howto"><summary>कसरी निवेदन दिने · How to apply ${I.down}</summary><h4>कागजात · Papers</h4><ul class="check">${P.length?li(P):`<li>सूचनामा लेखिएका कागजात · As listed in the notice</li>`}</ul><h4>चरण · Steps</h4><ul class="check">${li(S.length?S:STEPS)}</ul>${SCAM}</details>`;
+  return `<details class="howto"><summary>${T("कसरी निवेदन दिने","How to apply")} ${I.down}</summary><h4>${T("कागजात","Papers")}</h4><ul class="check">${P.length?li(P):`<li>${T("सूचनामा लेखिएका कागजात","As listed in the notice")}</li>`}</ul><h4>${T("चरण","Steps")}</h4><ul class="check">${li(S.length?S:STEPS.map(x=>x.split(" · ")[LANG=="ne"?0:1]))}</ul>${SCAM()}</details>`;
 }
 const TYPES=[["","सबै","All"],["crops","बाली","Crops"],["livestock","पशुपालन","Livestock"],["fish","माछा","Fish"],["women","महिला","Women"],["youth","युवा","Youth"],["group","समूह/सहकारी","Group or co-op"]];
 const fits=r=>!ftype||!r.for_whom||r.for_whom.split(/\s+/).includes(ftype);
 function order(a,b){const k=r=>r._s=="open"?0:r._s=="ongoing"?1:r._s=="announced"||r._s=="check"?2:3;return k(a)-k(b)||((a._days??999)-(b._days??999))}
-const count=(n,o)=>`${nd(n)} ${o?"खुला वा चालु · open or ongoing":"सूचना · notices"}`;
+const count=(n,o)=>`${nd(n)} ${o?T("खुला वा चालु","open or ongoing"):T("सूचना","notices")}`;
 function block(title,sub,list){
   const show=list.filter(r=>!openOnly||r._s!="closed").sort(order);
-  return `<section><h2>${title}</h2><p class="sub">${sub} · ${count(show.length,openOnly)}</p>${show.length?`<div class="grid">${show.map(card).join("")}</div>`:`<div class="empty">अहिले यहाँ खुला सूचना छैन। · Nothing open here right now. Check back soon, or switch to “All this year”.</div>`}</section>`;
+  return `<section><h2>${title}</h2><p class="sub">${sub} · ${count(show.length,openOnly)}</p>${show.length?`<div class="grid">${show.map(card).join("")}</div>`:`<div class="empty">${T("अहिले यहाँ खुला सूचना छैन। पछि फेरि हेर्नुहोस्, वा “यो वर्षका सबै” छान्नुहोस्।","Nothing open here right now. Check back soon, or switch to “All this year”.")}</div>`}</section>`;
 }
 function reports(list){
   if(!list.length)return "";
-  return `<section><h2>प्रतिवेदन र नियम · Reports and rules</h2><p class="sub">कार्यविधि, तथ्याङ्क र कम्पनीका लागि सूचना · Procedures, data and calls for companies</p><div class="list">${list.map(r=>{const u=safeUrl(r.link);return `<div class="li"><div><p class="t">${esc(r.title_ne||r.title_en)}</p><p class="m">${esc(r.title_ne?r.title_en+" · ":"")}${esc(r.office)}</p></div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">हेर्नुहोस् · View →</a>`:""}</div>`}).join("")}</div></section>`;
+  return `<section><h2>${T("प्रतिवेदन र नियम","Reports and rules")}</h2><p class="sub">${T("कार्यविधि, तथ्याङ्क र कम्पनीका लागि सूचना","Procedures, data and calls for companies")}</p><div class="list">${list.map(r=>{const u=safeUrl(r.link);return `<div class="li"><div><p class="t">${esc(LANG=="ne"?(r.title_ne||r.title_en):(r.title_en||r.title_ne))}</p><p class="m">${esc(LANG=="en"&&r.title_ne?r.title_ne+" · ":"")}${esc(F(r,"office","office_ne"))}</p></div>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${T("हेर्नुहोस् →","View →")}</a>`:""}</div>`}).join("")}</div></section>`;
 }
 function render(){
   document.querySelectorAll("#provs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p==prov));
   document.querySelectorAll("#types button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t==ftype));
   const sel=$("dist");const P=PROV.find(p=>p[0]==prov);
   sel.disabled=!P;
-  sel.innerHTML=P?`<option value="">सबै जिल्ला · Whole province</option>`+P[2].map(d=>`<option value="${d[0]}">${d[1]} · ${d[0]}</option>`).join(""):`<option value="">पहिले प्रदेश छान्नुहोस् · Pick a province first</option>`;
+  sel.innerHTML=P?`<option value="">${T("सबै जिल्ला","Whole province")}</option>`+P[2].map(d=>`<option value="${d[0]}">${T(d[1],d[0])}</option>`).join(""):`<option value="">${T("पहिले प्रदेश छान्नुहोस्","Pick a province first")}</option>`;
   sel.value=dist;
   $("showOpen").setAttribute("aria-pressed",openOnly);$("showAll").setAttribute("aria-pressed",!openOnly);
   const all=rows.map(live).filter(fits);
@@ -574,26 +608,26 @@ function render(){
   let h="";
   if(q){
     const w=q.toLowerCase().split(/\s+/).filter(Boolean);
-    const hit=all.filter(r=>{const t=[r.title_ne,r.title_en,r.office,r.kind,r.support,r.who_can_apply,r.district,r.province,NEP[r.district]||"",NEP[r.province]||""].join(" ").toLowerCase();return w.every(x=>t.includes(x))});
-    h+=`<section><h2>खोज नतिजा · Search results for “${esc(q)}”</h2><p class="sub">${nd(hit.length)} सूचना भेटियो · ${hit.length} ${hit.length==1?"notice":"notices"} found · <a href="#" id="clearq">खोज हटाउनुहोस् · Clear search</a></p>${hit.length?`<div class="grid">${hit.sort(order).map(card).join("")}</div>`:`<div class="empty">केही भेटिएन। अर्को शब्दले खोज्नुहोस्। · Nothing found. Try another word, like a district or crop.</div>`}</section>`;
+    const hit=all.filter(r=>{const t=[r.title_ne,r.title_en,r.office,r.office_ne,r.support_ne,r.who_ne,r.kind,r.support,r.who_can_apply,r.district,r.province,NEP[r.district]||"",NEP[r.province]||""].join(" ").toLowerCase();return w.every(x=>t.includes(x))});
+    h+=`<section><h2>${T(`“${esc(q)}” को खोज नतिजा`,`Search results for “${esc(q)}”`)}</h2><p class="sub">${T(`${nd(hit.length)} सूचना भेटियो`,`${hit.length} ${hit.length==1?"notice":"notices"} found`)} · <a href="#" id="clearq">${T("खोज हटाउनुहोस्","Clear search")}</a></p>${hit.length?`<div class="grid">${hit.sort(order).map(card).join("")}</div>`:`<div class="empty">${T("केही भेटिएन। जिल्ला वा बालीको नाम जस्ता अर्को शब्दले खोज्नुहोस्।","Nothing found. Try another word, like a district or crop.")}</div>`}</section>`;
   }else if(kindF=="loan"){
     const hit=L.filter(r=>/loan|insurance/i.test(r.kind));
-    h+=`<section><h2>ऋण र बीमा अनुदान · Loan and insurance help</h2><p class="sub">${nd(hit.length)} सूचना · notices · <a href="#" id="clearq">सबै सूचना हेर्नुहोस् · Show all notices</a></p><div class="grid">${hit.sort(order).map(card).join("")}</div></section>`;
+    h+=`<section><h2>${T("ऋण र बीमा अनुदान","Loan and insurance help")}</h2><p class="sub">${nd(hit.length)} ${T("सूचना","notices")} · <a href="#" id="clearq">${T("सबै सूचना हेर्नुहोस्","Show all notices")}</a></p><div class="grid">${hit.sort(order).map(card).join("")}</div></section>`;
   }else{
     const nat=L.filter(r=>r.province=="All");
     if(!P){
       const counts=PROV.map(p=>[p,L.filter(r=>r.province==p[0]&&r._s=="open").length]);
       const max=Math.max(1,...counts.map(c=>c[1]));
-      h+=`<section><h2>प्रदेश अनुसार खुला सूचना · Open notices by province</h2><p class="sub">थिच्नुहोस् र आफ्नो जिल्ला छान्नुहोस् · Tap a province to choose your district</p><div class="bars">${counts.map(([p,n])=>`<button class="bar${n?"":" zero"}" data-p="${p[0]}"><span>${p[1]} · ${p[0]}</span><span class="track"><i class="fill" style="width:${n/max*100}%"></i></span><b>${nd(n)}</b></button>`).join("")}</div></section>`;
+      h+=`<section><h2>${T("प्रदेश अनुसार खुला सूचना","Open notices by province")}</h2><p class="sub">${T("प्रदेश थिचेर आफ्नो जिल्ला छान्नुहोस्","Tap a province to choose your district")}</p><div class="bars">${counts.map(([p,n])=>`<button class="bar${n?"":" zero"}" data-p="${p[0]}"><span>${T(p[1],p[0])}</span><span class="track"><i class="fill" style="width:${n/max*100}%"></i></span><b>${nd(n)}</b></button>`).join("")}</div></section>`;
       const open=L.filter(r=>r._s=="open"&&r._days!=null).sort(order).slice(0,6);
-      h+=`<section><h2>छिट्टै बन्द हुने · Closing soon across Nepal</h2><p class="sub">अन्तिम मिति नजिक भएका पहिले · Nearest deadlines first</p>${open.length?`<div class="grid">${open.map(card).join("")}</div>`:`<div class="empty">अहिले कुनै खुला सूचना छैन। · Nothing open right now.</div>`}</section>`;
-      h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+      h+=`<section><h2>${T("देशभर छिट्टै बन्द हुने","Closing soon across Nepal")}</h2><p class="sub">${T("अन्तिम मिति नजिक भएका पहिले","Nearest deadlines first")}</p>${open.length?`<div class="grid">${open.map(card).join("")}</div>`:`<div class="empty">${T("अहिले कुनै खुला सूचना छैन।","Nothing open right now.")}</div>`}</section>`;
+      h+=block(T("राष्ट्रव्यापी","Nationwide"),T("संघीय सरकार, सबै प्रदेशका लागि","Federal, for all provinces"),nat);
     }else{
       const pr=L.filter(r=>r.province==prov);
-      if(dist){const D=NEP[dist];h+=block(`${D} जिल्ला · ${dist} district`,"यो जिल्लाका कार्यालयबाट · From offices in this district",pr.filter(r=>r.district==dist))}
-      else{const ds=pr.filter(r=>r.district!="All");h+=block(`${P[1]} प्रदेशका जिल्लाहरू · Districts in ${P[0]}`,"जिल्ला कार्यालयका सूचना · From district offices",ds)}
-      h+=block(`${P[1]} प्रदेश · ${P[0]} Province`,"पूरै प्रदेशका लागि · For the whole province",pr.filter(r=>r.district=="All"));
-      h+=block("राष्ट्रव्यापी · Nationwide","संघीय सरकार, सबै प्रदेशका लागि · Federal, for all provinces",nat);
+      if(dist){const D=NEP[dist];h+=block(T(`${D} जिल्ला`,`${dist} district`),T("यो जिल्लाका कार्यालयबाट","From offices in this district"),pr.filter(r=>r.district==dist))}
+      else{const ds=pr.filter(r=>r.district!="All");h+=block(T(`${P[1]} प्रदेशका जिल्लाहरू`,`Districts in ${P[0]}`),T("जिल्ला कार्यालयका सूचना","From district offices"),ds)}
+      h+=block(T(`${P[1]} प्रदेश`,`${P[0]} Province`),T("पूरै प्रदेशका लागि","For the whole province"),pr.filter(r=>r.district=="All"));
+      h+=block(T("राष्ट्रव्यापी","Nationwide"),T("संघीय सरकार, सबै प्रदेशका लागि","Federal, for all provinces"),nat);
     }
     h+=reports(info.filter(r=>!P||r.province=="All"||r.province==prov));
   }
@@ -605,18 +639,20 @@ function render(){
 function home(){
   const L=rows.map(live).filter(r=>!isInfo(r));
   const dl=L.filter(r=>r._s=="open"&&r._days!=null).sort((a,b)=>a._days-b._days).slice(0,5);
-  $("dateList").innerHTML=dl.length?dl.map(r=>{const p=bsParts(r.deadline_bs);return `<li><span class="d ${r._days<=7?"urgent":""}">${p?`${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d} · ${r._days==0?"today":r._days+(r._days==1?" day left":" days left")}</small>`:esc(r.deadline_bs)}</span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(NEP[r.district]||NEP[r.province]||"राष्ट्रव्यापी")} · ${esc(r.office)}</span></span></li>`}).join(""):`<li><span class="d">—</span><span>अहिले कुनै खुला सूचना छैन · Nothing open right now</span></li>`;
+  $("dateList").innerHTML=dl.length?dl.map(r=>{const p=bsParts(r.deadline_bs);return `<li><span class="d ${r._days<=7?"urgent":""}">${p?`${T(p.m[0],p.m[1])} ${nd(p.d)}<small>${r._days==0?T("आज","today"):T(`${nd(r._days)} दिन बाँकी`,`${r._days} ${r._days==1?"day":"days"} left`)}</small>`:esc(DL(r.deadline_bs))}</span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(LANG=="ne"?(r.title_ne||r.title_en):(r.title_en||r.title_ne))}</a><span class="m">${esc(r.district!="All"?nm(r.district):r.province!="All"?nm(r.province):T("राष्ट्रव्यापी","Nationwide"))} · ${esc(F(r,"office","office_ne"))}</span></span></li>`}).join(""):`<li><span class="d">—</span><span>${T("अहिले कुनै खुला सूचना छैन","Nothing open right now")}</span></li>`;
   const nw=L.filter(r=>r._s!="closed"&&bsParts(r.published_bs)).sort((a,b)=>b.published_bs.slice(0,10).localeCompare(a.published_bs.slice(0,10))).slice(0,5);
-  $("newsList").innerHTML=nw.map(r=>{const p=bsParts(r.published_bs);return `<li><span class="d">${p.m[0]} ${nd(p.d)}<small>${p.m[1]} ${p.d}, ${p.y}</small></span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(r.title_ne||r.title_en)}</a><span class="m">${esc(r.office)}</span></span></li>`}).join("");
+  $("newsList").innerHTML=nw.map(r=>{const p=bsParts(r.published_bs);return `<li><span class="d">${T(p.m[0],p.m[1])} ${nd(p.d)}<small>${T(nd(p.y),p.y+" BS")}</small></span><span><a class="t" href="#finder" data-id="${esc(r.id)}">${esc(LANG=="ne"?(r.title_ne||r.title_en):(r.title_en||r.title_ne))}</a><span class="m">${esc(F(r,"office","office_ne"))}</span></span></li>`}).join("");
   document.querySelectorAll(".box a.t").forEach(a=>a.onclick=e=>{const r=rows.find(x=>x.id==a.dataset.id);if(!r)return;q="";kindF="";if(r.province!="All"){prov=r.province;dist=r.district!="All"?r.district:""}else{prov="";dist=""}openOnly=true;ftype="";e.preventDefault();render();const el=document.getElementById("n-"+r.id);if(el){el.scrollIntoView({block:"start"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")}else $("finder").scrollIntoView({block:"start"})});
   const c=rows[0]?.checked_bs||"";
-  $("upd").textContent=bsDate(c)?`अपडेट: ${bsDate(c,true)} · ${nd(L.filter(r=>r._s=="open").length)} खुला · ${L.filter(r=>r._s=="open").length} open now`:"";
+  $("upd").textContent=bsDate(c)?T(`अपडेट: ${bsDate(c,true)} · ${nd(L.filter(r=>r._s=="open").length)} खुला`,`Updated ${bsDate(c,true)} · ${L.filter(r=>r._s=="open").length} open now`):"";
   $("checked").textContent=bsDate(c)||c;
 }
 function pick(p){prov=p;dist="";q="";kindF="";render()}
-$("provs").innerHTML=PROV.map(p=>`<button data-p="${p[0]}" aria-pressed="false">${p[1]} · ${p[0]}</button>`).join("");
+function chips(){$("provs").innerHTML=PROV.map(p=>`<button data-p="${p[0]}" aria-pressed="false">${T(p[1],p[0])}</button>`).join("");
 $("provs").onclick=e=>{const b=e.target.closest("button");if(b)pick(b.dataset.p==prov?"":b.dataset.p)};
-$("types").innerHTML=TYPES.map(x=>`<button data-t="${x[0]}" aria-pressed="false">${x[1]} · ${x[2]}</button>`).join("");
+$("types").innerHTML=TYPES.map(x=>`<button data-t="${x[0]}" aria-pressed="false">${T(x[1],x[2])}</button>`).join("");$("q").placeholder=T("सूचना खोज्नुहोस्","Search notices");document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==LANG))}
+chips();
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{if(b.dataset.l==LANG)return;LANG=b.dataset.l;const h=document.documentElement;h.lang=LANG;h.classList.toggle("ln",LANG=="ne");h.classList.toggle("le",LANG=="en");try{localStorage.setItem("kc-lang",LANG)}catch(e){}chips();if(rows.length){home();render()}loadPrices();drawOpps()});
 $("types").onclick=e=>{const b=e.target.closest("button");if(b){ftype=b.dataset.t;render()}};
 $("dist").onchange=e=>{dist=e.target.value;render()};
 $("showOpen").onclick=()=>{openOnly=true;render()};
@@ -626,22 +662,40 @@ document.querySelector('[data-kind=loan]').onclick=e=>{e.preventDefault();kindF=
 const navLinks=[...document.querySelectorAll(".nav a")];let lastNav=null;
 const secs=navLinks.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
 addEventListener("scroll",()=>{let cur=navLinks[0];secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<120)cur=navLinks[i]});navLinks.forEach(a=>a.classList.toggle("on",a==cur));if(cur!=lastNav){lastNav=cur;const ul=cur.closest("ul");ul.scrollTo({left:cur.parentNode.offsetLeft-16,behavior:"smooth"})}},{passive:true});
-const UNIT={kg:"के.जी. · kg",dozen:"दर्जन · dozen",piece:"गोटा · piece"};
-const rs=v=>{const n=+v;return isNaN(n)?esc(v):"रू "+nd(n%1?n.toFixed(2):n)};
-fetch("prices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const p=parseCSV(t);if(!p.length)throw 0;
-  const d=bsDate(p[0].date_bs);const bp=bsParts(p[0].date_bs);$("pdate").textContent=bp?`${bp.m[0]} ${nd(bp.d)} को भाउ · Prices on ${bp.m[1]} ${bp.d}, ${bp.y}`:p[0].date_bs;
-  const G={veg:"तरकारी · Vegetables",fruit:"फलफूल · Fruit",fish:"माछा · Fish"};let g="",h="";
+const UNIT={kg:["के.जी.","kg"],dozen:["दर्जन","dozen"],piece:["गोटा","piece"]};
+const rs=v=>{const n=+v;return isNaN(n)?esc(v):T("रू ","Rs ")+nd(n%1?n.toFixed(2):n)};
+function loadPrices(){fetch("prices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const p=parseCSV(t);if(!p.length)throw 0;
+  const d=bsDate(p[0].date_bs);const bp=bsParts(p[0].date_bs);$("pdate").textContent=bp?T(`${bp.m[0]} ${nd(bp.d)}, ${nd(bp.y)} को भाउ`,`Prices on ${bp.m[1]} ${bp.d}, ${bp.y} BS`):p[0].date_bs;
+  const G={veg:T("तरकारी","Vegetables"),fruit:T("फलफूल","Fruit"),fish:T("माछा","Fish")};let g="",h="";
   const groups=[...new Set(p.map(r=>r.group))];
   p.forEach(r=>{
-    h+=`<tr data-g="${esc(r.group)}"><td>${esc(r.name_ne)}<small>${esc(r.name_en)}${r.unit!="kg"?" · "+esc(UNIT[r.unit]||r.unit):""}</small></td><td>${rs(r.min)}</td><td>${rs(r.max)}</td><td class="avg">${rs(r.avg)}</td></tr>`});
+    h+=`<tr data-g="${esc(r.group)}"><td>${esc(LANG=="ne"?(r.name_ne||r.name_en):(r.name_en||r.name_ne))}${r.unit!="kg"?`<small>${T("प्रति ","per ")}${esc(UNIT[r.unit]?T(UNIT[r.unit][0],UNIT[r.unit][1]):r.unit)}</small>`:""}</td><td>${rs(r.min)}</td><td>${rs(r.max)}</td><td class="avg">${rs(r.avg)}</td></tr>`});
   $("pbody").innerHTML=h;
   $("ptabs").innerHTML=groups.map(x=>`<button type="button" data-g="${esc(x)}" aria-pressed="false">${G[x]||esc(x)}</button>`).join("");
   const PREV=5;let curG="",full=false;
-  const showG=x=>{curG=x;let i=0,n=0;document.querySelectorAll("#pbody tr").forEach(tr=>{const m=tr.dataset.g==x;if(m)n++;tr.hidden=!m||(!full&&++i>PREV)});document.querySelectorAll("#ptabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g==x));const mb=$("pmore");mb.hidden=n<=PREV;mb.textContent=full?"कम देखाउनुहोस् · Show fewer":`सबै ${nd(n)} हेर्नुहोस् · Show all ${n} ↓`};
-  showG(groups[0]);$("ptabs").onclick=e=>{const b=e.target.closest("button");if(b){full=false;showG(b.dataset.g)}};$("pmore").onclick=()=>{full=!full;showG(curG)}}).catch(()=>{$("pdate").textContent="भाउ लोड हुन सकेन · Couldn't load prices"});
+  const showG=x=>{curG=x;let i=0,n=0;document.querySelectorAll("#pbody tr").forEach(tr=>{const m=tr.dataset.g==x;if(m)n++;tr.hidden=!m||(!full&&++i>PREV)});document.querySelectorAll("#ptabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g==x));const mb=$("pmore");mb.hidden=n<=PREV;mb.textContent=full?T("कम देखाउनुहोस्","Show fewer"):T(`सबै ${nd(n)} हेर्नुहोस् ↓`,`Show all ${n} ↓`)};
+  showG(groups[0]);$("ptabs").onclick=e=>{const b=e.target.closest("button");if(b){full=false;showG(b.dataset.g)}};$("pmore").onclick=()=>{full=!full;showG(curG)}}).catch(()=>{$("pdate").textContent=T("भाउ लोड हुन सकेन","Couldn't load prices")});}
+loadPrices();
+const OG=[["gov","सरकारी जागिर","Government jobs"],["ngo","संस्था र परियोजनाका जागिर","NGO and project jobs"],["intern","इन्टर्नसिप","Internships"],["schol","छात्रवृत्ति","Scholarships"]];
+let OPP=[],curO="gov";
+function oppDays(bs,refBs,refAd){const N=x=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(x||"");return m?[+m[1],+m[2],+m[3]]:null};const a=N(bs),b=N(refBs),d=parseAD(refAd);if(!a||!b||!d||a[0]!=b[0]||a[1]!=b[1])return null;const x=new Date(d);x.setDate(x.getDate()-(b[2]-a[2]));return Math.round((x-today)/864e5)}
+function oppCard(r){const dd=Math.round((parseAD(r.double_ad)-today)/864e5),nd0=oppDays(r.deadline_bs,r.double_bs,r.double_ad);const pn=bsParts(r.deadline_bs),pd=bsParts(r.double_bs);
+ const dn=x=>T(`${x.m[0]} ${nd(x.d)}`,`${x.m[1]} ${x.d}`);const left=n=>n==0?T("आज अन्तिम दिन","last day today"):T(`${nd(n)} दिन बाँकी`,`${n} ${n==1?"day":"days"} left`);
+ const normal=nd0!=null&&nd0>=0?`<b>${T("सामान्य दस्तुर","Normal fee")}: ${dn(pn)}${T(" सम्म","")} (${left(nd0)})</b>`:`<span class="past">${T("सामान्य दस्तुर","Normal fee")}: ${dn(pn)}</span> ${T("म्याद सकियो","closed")}<br>`;
+ const dbl=nd0!=null&&nd0>=0?`${T("दोब्बर दस्तुर तिरेर","With double fee")}: ${dn(pd)}${T(" सम्म","")}`:`<b>${T("दोब्बर दस्तुर तिरेर","With double fee")}: ${dn(pd)}${T(" सम्म","")} (${left(dd)})</b>`;
+ const u=safeUrl(r.link);let host="";try{host=new URL(u).hostname.replace(/^www\./,"")}catch(e){}const ck=bsParts(r.checked_bs);
+ return `<article class="ocard"><p class="org">${esc(T(r.org_ne,r.org_en))}</p><h3>${esc(T(r.title_ne,r.title_en))}</h3>${LANG=="en"&&r.title_official=="yes"?`<p class="en" lang="ne">${esc(r.title_ne)}</p>`:""}<p class="lvl">${esc(T(r.posts_ne,r.posts_en))}</p><p class="dl${dd<=3?" soon":""}">${normal}${dbl}</p><p class="how">${esc(T(r.apply_ne,r.apply_en))}</p><p class="srcline">${I.ok}<span>${T("स्रोत","Source")}: ${esc(host)} · ${esc(T(r.notice_no,r.notice_en||r.notice_no))}${ck?` · ${T(`जाँचिएको ${ck.m[0]} ${nd(ck.d)}`,`Checked ${ck.m[1]} ${ck.d}`)}`:""}</span></p>${u?`<div class="actions"><a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${T("मूल सूचना हेर्नुहोस्","Original notice")} ${I.ext}</a></div>`:""}</article>`}
+function drawOpps(){if(!$("obody"))return;const open=OPP.filter(r=>{const d=parseAD(r.double_ad);return d&&d>=today});
+ $("otabs").innerHTML=OG.map(g=>{const n=open.filter(r=>r.group==g[0]).length;return `<button type="button" data-g="${g[0]}" aria-pressed="${g[0]==curO}">${T(g[1],g[2])}<small>(${nd(n)})</small></button>`}).join("");
+ const list=open.filter(r=>r.group==curO).sort((a,b)=>parseAD(a.double_ad)-parseAD(b.double_ad));
+ $("obody").innerHTML=list.length?list.map(oppCard).join(""):`<div class="empty">${T("अहिले यहाँ जाँचिएको खुला अवसर छैन। आधिकारिक सूचना भेटिएपछि यहाँ थपिनेछ।","Nothing checked and open here right now. We add items once we find them on the official notice.")}</div>`}
+function loadOpps(){if(!$("obody"))return;fetch("opportunities.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{OPP=parseCSV(t);drawOpps()}).catch(()=>{$("obody").innerHTML=`<div class="empty">${T("अवसर लोड हुन सकेन","Couldn't load opportunities")}</div>`})}
+if($("otabs"))$("otabs").onclick=e=>{const b=e.target.closest("button");if(b){curO=b.dataset.g;drawOpps()}};
+loadOpps();
+
 if($("kbody"))fetch("khabar.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const k=parseCSV(t);
-  $("kbody").innerHTML=k.length?k.map(r=>{const u=safeUrl(r.source_url),d=bsDate(r.date_bs);return `<article class="post${r.draft=="yes"?" draft":""}">${r.draft=="yes"?`<span class="dtag">DRAFT · Abdhesh to rewrite before live</span>`:""}<span class="d">${d||esc(r.date_bs)}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p>${r.source_name?`<p class="src">स्रोत · Source: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source_name)}</a>`:esc(r.source_name)}</p>`:""}</article>`}).join(""):`<div class="empty">पहिलो खबर छिट्टै · First post coming soon.</div>`}).catch(()=>{$("kbody").innerHTML=`<div class="empty">खबर लोड हुन सकेन · Couldn't load the news.</div>`});
-fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">सूचना लोड हुन सकेन · Couldn't load the notices. Please refresh.</div>`});
+  $("kbody").innerHTML=k.length?k.map(r=>{const u=safeUrl(r.source_url),d=bsDate(r.date_bs);return `<article class="post${r.draft=="yes"?" draft":""}">${r.draft=="yes"?`<span class="dtag">DRAFT · Abdhesh to rewrite before live</span>`:""}<span class="d">${d||esc(r.date_bs)}</span><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p>${r.source_name?`<p class="src">${T("स्रोत","Source")}: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source_name)}</a>`:esc(r.source_name)}</p>`:""}</article>`}).join(""):`<div class="empty">${T("पहिलो खबर छिट्टै","First post coming soon.")}</div>`}).catch(()=>{$("kbody").innerHTML=`<div class="empty">${T("खबर लोड हुन सकेन","Couldn't load the news.")}</div>`});
+fetch("notices.csv").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{rows=parseCSV(t);home();render()}).catch(()=>{$("out").innerHTML=`<div class="empty">${T("सूचना लोड हुन सकेन। पेज फेरि खोल्नुहोस्।","Couldn't load the notices. Please refresh.")}</div>`});
 }
 </script>
 </body>
