@@ -1,26 +1,26 @@
 date_bs,group,name_ne,name_en,unit,min,max,avg
-2083-09-16,veg,गोलभेडा ठूलो(नेपाली),Tomato big (Nepali),kg,60,70,65
-2083-09-16,veg,गोलभेडा सानो(लोकल),Tomato small (local),kg,25,35,30
-2083-09-16,veg,आलु रातो(लाम्चो),Potato red (long),kg,40,45,42.50
-2083-09-16,veg,आलु सेतो,Potato white,kg,28,32,29.67
-2083-09-16,veg,प्याज सुकेको (भारतीय),Onion dry (Indian),kg,47,52,48.83
-2083-09-16,veg,गाजर(लोकल),Carrot (local),kg,80,90,87.50
-2083-09-16,veg,बन्दा(लोकल),Cabbage (local),kg,20,30,25
-2083-09-16,veg,काउली स्थानिय,Cauliflower (local),kg,34,45,39
-2083-09-16,veg,मूला रातो,Radish red,kg,20,30,25
-2083-09-16,veg,भन्टा लाम्चो,Brinjal long,kg,50,60,55
-2083-09-16,veg,मटरकोशा,Green peas (pods),kg,80,90,85
-2083-09-16,veg,घिउ सिमी(लोकल),Beans (local),kg,90,100,95
-2083-09-16,veg,काक्रो(लोकल),Cucumber (local),kg,65,90,78.75
-2083-09-16,veg,रायो साग,Mustard greens,kg,50,80,65
-2083-09-16,veg,पालूगो साग,Spinach,kg,150,200,175
-2083-09-16,veg,च्याउ(कन्य),Mushroom (button),kg,120,150,135
-2083-09-16,veg,खुर्सानी हरियो(लाम्चो),Green chilli (long),kg,60,70,65
-2083-09-16,veg,अदुवा,Ginger,kg,90,100,95
-2083-09-16,veg,लसुन सुकेको नेपाली,Garlic dry (Nepali),kg,240,260,253.33
-2083-09-16,veg,हरियो धनिया,Green coriander,kg,100,150,125
-2083-09-16,fruit,स्याउ(फूजी),Apple (Fuji),kg,300,350,325
-2083-09-16,fruit,केरा(नेपाली),Banana (Nepali),dozen,100,150,125
-2083-09-16,fruit,सुन्तला(नेपाली),Orange (Nepali),kg,100,130,115
-2083-09-16,fruit,कागती,Lemon,kg,150,200,175
-2083-09-16,fish,ताजा माछा(रहु),Fresh fish (Rohu),kg,340,370,355
+2083-09-18,veg,गोलभेडा ठूलो(नेपाली),Tomato big (Nepali),kg,60,70,65
+2083-09-18,veg,गोलभेडा सानो(लोकल),Tomato small (local),kg,20,30,26.25
+2083-09-18,veg,आलु रातो(लाम्चो),Potato red (long),kg,35,40,38.57
+2083-09-18,veg,आलु सेतो,Potato white,kg,28,32,29.33
+2083-09-18,veg,प्याज सुकेको (भारतीय),Onion dry (Indian),kg,46,52,48.67
+2083-09-18,veg,गाजर(लोकल),Carrot (local),kg,80,90,85
+2083-09-18,veg,बन्दा(लोकल),Cabbage (local),kg,15,25,21.25
+2083-09-18,veg,काउली स्थानिय,Cauliflower (local),kg,25,35,30
+2083-09-18,veg,मूला रातो,Radish red,kg,20,30,25
+2083-09-18,veg,भन्टा लाम्चो,Brinjal long,kg,50,60,55
+2083-09-18,veg,मटरकोशा,Green peas (pods),kg,80,90,85
+2083-09-18,veg,घिउ सिमी(लोकल),Beans (local),kg,90,100,95
+2083-09-18,veg,काक्रो(लोकल),Cucumber (local),kg,55,70,63
+2083-09-18,veg,रायो साग,Mustard greens,kg,40,80,63.33
+2083-09-18,veg,पालूगो साग,Spinach,kg,130,180,155
+2083-09-18,veg,च्याउ(कन्य),Mushroom (button),kg,130,160,148.33
+2083-09-18,veg,खुर्सानी हरियो(लाम्चो),Green chilli (long),kg,60,70,65
+2083-09-18,veg,अदुवा,Ginger,kg,90,100,95
+2083-09-18,veg,लसुन सुकेको नेपाली,Garlic dry (Nepali),kg,240,260,251.67
+2083-09-18,veg,हरियो धनिया,Green coriander,kg,80,130,102
+2083-09-18,fruit,स्याउ(फूजी),Apple (Fuji),kg,300,350,325
+2083-09-18,fruit,केरा(नेपाली),Banana (Nepali),dozen,100,150,125
+2083-09-18,fruit,सुन्तला(नेपाली),Orange (Nepali),kg,100,130,115
+2083-09-18,fruit,कागती,Lemon,kg,150,200,175
+2083-09-18,fish,ताजा माछा(रहु),Fresh fish (Rohu),kg,340,370,355
